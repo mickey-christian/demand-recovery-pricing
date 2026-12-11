@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "rows_per_method": 90000,
+  "scenario_count": 9,
+  "rounds": 5,
+  "method_rows": {
+    "oracle": 90000,
+    "naive": 90000,
+    "censoring_aware": 90000
+  },
+  "original_e0_validator_passed_for_all_methods": true
+}

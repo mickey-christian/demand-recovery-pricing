@@ -1,0 +1,41 @@
+{
+  "experiment": "E3",
+  "scenarios": [
+    "S02",
+    "S10",
+    "S11",
+    "S03",
+    "S06",
+    "S07",
+    "S04",
+    "S12",
+    "S13"
+  ],
+  "rounds_per_scenario": 100,
+  "dataset_version": "v4-20261127",
+  "dataset_sha256": "73942521c61b63b27e0c08c3a09ba1e3d41ed4b0bbd8c80f88cc8ee79e4ca8c0",
+  "config_sha256": "e30291ff21059f2e8c4646168dea82003983981b853556b39e9d9fc60dc419c1",
+  "source_runtime": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "sklearn": "1.2.2",
+    "yaml": "6.0.1"
+  },
+  "original_base_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "files": {
+    "metrics_per_round.csv": {
+      "rows": 8100,
+      "source_file_sha256": "fd03d7f1b249953a0b2ee7b347aafc9d5d4ffbff83ff2c76e40e3633c24e08c4",
+      "sha256": "e37d5abd86b6b3542cbdc4ad34ca6ba857c26c9bfd8b78a15c1e224059c50454"
+    },
+    "expected_summary.csv": {
+      "rows": 459,
+      "source_file_sha256": "999935a04bfb74aeff6a08378b5327a06f8afe91a51ce40bced474f313bd41e9",
+      "sha256": "85cc699408f25c97fe8f43d9603be7415f5256ff0d9e0fb07ff9301cb47e10db"
+    }
+  },
+  "usage": "Numerical regression references only. The training entry never reads these result tables.",
+  "source": "Uniform v4-20261127 100-repeat E3 scenario archive; not slide display values."
+}

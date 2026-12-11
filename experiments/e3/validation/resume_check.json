@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "unchanged_checkpoints": 45,
+  "checkpoint_hashes_and_mtimes_unchanged": true,
+  "per_round_metrics_bytes_unchanged": true,
+  "newly_trained_cells": 0,
+  "workers_changed_from": 4,
+  "workers_changed_to": 1
+}

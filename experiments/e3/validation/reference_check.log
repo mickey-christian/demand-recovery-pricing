@@ -1,0 +1,53 @@
+{
+  "base_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "shared_files_match": true,
+  "runtime": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.2.2",
+    "PyYAML": "6.0.1",
+    "matplotlib": "3.8.0",
+    "joblib": "1.2.0",
+    "threadpoolctl": "2.2.0"
+  },
+  "results": {
+    "experiment": "E3",
+    "scenario_count": 9,
+    "rounds_per_scenario": 100,
+    "metrics_rows": 8100,
+    "groups": [
+      "Overall",
+      "Low",
+      "High"
+    ],
+    "methods": [
+      "oracle",
+      "naive",
+      "censoring_aware"
+    ],
+    "checkpoints_validated": 0,
+    "public_evaluator_rechecked": false,
+    "group_weighting": "pricing 50/50; recovery weighted by identifiable censored observations",
+    "status": "passed"
+  },
+  "reference_comparison": {
+    "rows_compared": 8100,
+    "atol": 1e-08,
+    "maximum_absolute_differences": {
+      "profit": 0.0,
+      "profit_ratio": 0.0,
+      "regret": 0.0,
+      "price_mae": 0.0,
+      "price_bias": 0.0,
+      "price_mean": 0.0,
+      "demand_mae": 0.0,
+      "fit_seed": 0.0,
+      "n_censored": 0.0,
+      "n_identified": 0.0,
+      "r_actual": 0.0,
+      "zero_inventory_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "experiment": "E4.2",
+  "data_version": "2.0.0",
+  "dataset_sha256": "a896f4bd54d582eb3a55c472fc2cba8597b0979bdc2e47cb7f054d78c2355dd3",
+  "config_sha256": "f3a69493fab6fc7c2130fd661afd180f46a357654dfd29dae023992b8380d10e",
+  "fit_seed_manifest_sha256": "deb402ab59b61bc090826b9f784de4af593df53755313c656687e34c39968b41",
+  "scenarios": [
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18"
+  ],
+  "rounds": 100,
+  "methods": [
+    "naive",
+    "censoring_aware",
+    "censored_poisson"
+  ],
+  "censoring_rule": "D >= Y",
+  "cp_assumption": "D = 1 + Poisson(lambda), fitted on NB observations",
+  "rsf_cp_surrogate_boundary": "P(D >= Y) = S(Y-1)",
+  "seed_source": "config/fit_seeds.json"
+}

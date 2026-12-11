@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "original_e0_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "original_files_checked": 507,
+  "original_files_modified": [],
+  "only_added_prefix": "experiments/e3/",
+  "actual_training": {
+    "rounds_per_scenario": 5,
+    "scenarios": 9,
+    "cells": 45,
+    "metrics_rows": 405
+  },
+  "formal_100_rounds_retrained_for_handoff": false,
+  "archived_100_round_reference": {
+    "metric_rows": 8100,
+    "summary_rows": 459,
+    "summary_numeric_match": {
+      "checked_statistics": 459,
+      "absolute_tolerance": 1e-12,
+      "max_differences": {
+        "mean": 0.0,
+        "se": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n_rounds": 0.0
+      },
+      "status": "passed"
+    }
+  },
+  "pilot_reference_match": {
+    "rows_compared": 405,
+    "atol": 1e-08,
+    "maximum_absolute_differences": {
+      "profit": 8.881784197001252e-16,
+      "profit_ratio": 3.3306690738754696e-16,
+      "regret": 8.881784197001252e-16,
+      "price_mae": 0.0,
+      "price_bias": 0.0,
+      "price_mean": 0.0,
+      "demand_mae": 8.881784197001252e-16,
+      "fit_seed": 0.0,
+      "n_censored": 0.0,
+      "n_identified": 0.0,
+      "r_actual": 0.0,
+      "zero_inventory_rate": 0.0
+    }
+  },
+  "resume": {
+    "status": "passed",
+    "unchanged_checkpoints": 45,
+    "checkpoint_hashes_and_mtimes_unchanged": true,
+    "per_round_metrics_bytes_unchanged": true,
+    "newly_trained_cells": 0,
+    "workers_changed_from": 4,
+    "workers_changed_to": 1
+  },
+  "submission_export": {
+    "status": "passed",
+    "rows_per_method": 90000,
+    "scenario_count": 9,
+    "rounds": 5,
+    "method_rows": {
+      "oracle": 90000,
+      "naive": 90000,
+      "censoring_aware": 90000
+    },
+    "original_e0_validator_passed_for_all_methods": true
+  },
+  "unit_tests_passed": 7,
+  "figures_visually_reviewed": 3,
+  "all_code_hashes_match_tested_overlay": true
+}

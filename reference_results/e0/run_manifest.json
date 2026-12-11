@@ -1,0 +1,514 @@
+{
+  "config_sha256": "8f733646826feffbd7863666307016e4137d083d0d35d8f555c705d1a702857f",
+  "rounds": 100,
+  "seeds": [
+    {
+      "train_seed": 1732316436,
+      "test_seed": 907216788,
+      "fit_seed": 412731721
+    },
+    {
+      "train_seed": 4000608171,
+      "test_seed": 805665781,
+      "fit_seed": 3032675760
+    },
+    {
+      "train_seed": 3205445575,
+      "test_seed": 1571730588,
+      "fit_seed": 3199412820
+    },
+    {
+      "train_seed": 736227942,
+      "test_seed": 3567977214,
+      "fit_seed": 1386339185
+    },
+    {
+      "train_seed": 2472330666,
+      "test_seed": 2782782180,
+      "fit_seed": 2259784772
+    },
+    {
+      "train_seed": 2300892019,
+      "test_seed": 2814432428,
+      "fit_seed": 3242485551
+    },
+    {
+      "train_seed": 1888058000,
+      "test_seed": 4037609134,
+      "fit_seed": 2898922952
+    },
+    {
+      "train_seed": 2711176145,
+      "test_seed": 3694485611,
+      "fit_seed": 4027889527
+    },
+    {
+      "train_seed": 4132028796,
+      "test_seed": 3708766245,
+      "fit_seed": 607376571
+    },
+    {
+      "train_seed": 3085206133,
+      "test_seed": 267038602,
+      "fit_seed": 1905320910
+    },
+    {
+      "train_seed": 1700059878,
+      "test_seed": 3241298538,
+      "fit_seed": 2770593646
+    },
+    {
+      "train_seed": 646678241,
+      "test_seed": 591738466,
+      "fit_seed": 1220752284
+    },
+    {
+      "train_seed": 4056385618,
+      "test_seed": 2276575565,
+      "fit_seed": 563979132
+    },
+    {
+      "train_seed": 2268475636,
+      "test_seed": 1301548764,
+      "fit_seed": 1360045023
+    },
+    {
+      "train_seed": 1680992245,
+      "test_seed": 2869657494,
+      "fit_seed": 3269504649
+    },
+    {
+      "train_seed": 2394569884,
+      "test_seed": 3074813889,
+      "fit_seed": 2909800355
+    },
+    {
+      "train_seed": 27568811,
+      "test_seed": 2277689530,
+      "fit_seed": 804330987
+    },
+    {
+      "train_seed": 2763642402,
+      "test_seed": 397035111,
+      "fit_seed": 3712113474
+    },
+    {
+      "train_seed": 442319953,
+      "test_seed": 3607954803,
+      "fit_seed": 2285782597
+    },
+    {
+      "train_seed": 188346725,
+      "test_seed": 3789545489,
+      "fit_seed": 664435657
+    },
+    {
+      "train_seed": 999722620,
+      "test_seed": 147619344,
+      "fit_seed": 4041126495
+    },
+    {
+      "train_seed": 905859302,
+      "test_seed": 2520492473,
+      "fit_seed": 2267893498
+    },
+    {
+      "train_seed": 2137899005,
+      "test_seed": 1389126322,
+      "fit_seed": 818288845
+    },
+    {
+      "train_seed": 1350240853,
+      "test_seed": 3273949400,
+      "fit_seed": 688188183
+    },
+    {
+      "train_seed": 524424880,
+      "test_seed": 2072398954,
+      "fit_seed": 2249376027
+    },
+    {
+      "train_seed": 2306502112,
+      "test_seed": 1440625598,
+      "fit_seed": 899628128
+    },
+    {
+      "train_seed": 1081036140,
+      "test_seed": 2821803272,
+      "fit_seed": 3143513842
+    },
+    {
+      "train_seed": 3305471150,
+      "test_seed": 3492191683,
+      "fit_seed": 4178728476
+    },
+    {
+      "train_seed": 1468013966,
+      "test_seed": 207776346,
+      "fit_seed": 3349648084
+    },
+    {
+      "train_seed": 1037163007,
+      "test_seed": 2371346347,
+      "fit_seed": 1789102328
+    },
+    {
+      "train_seed": 2384989050,
+      "test_seed": 1786904528,
+      "fit_seed": 2322202341
+    },
+    {
+      "train_seed": 1003290747,
+      "test_seed": 1718641204,
+      "fit_seed": 3146969659
+    },
+    {
+      "train_seed": 1905087716,
+      "test_seed": 1250388308,
+      "fit_seed": 2035795513
+    },
+    {
+      "train_seed": 2360987703,
+      "test_seed": 1117843900,
+      "fit_seed": 2708779061
+    },
+    {
+      "train_seed": 592564746,
+      "test_seed": 4009085048,
+      "fit_seed": 2799979154
+    },
+    {
+      "train_seed": 1569895539,
+      "test_seed": 730754133,
+      "fit_seed": 3231684283
+    },
+    {
+      "train_seed": 2676404702,
+      "test_seed": 20517264,
+      "fit_seed": 1846750838
+    },
+    {
+      "train_seed": 3978851854,
+      "test_seed": 980509621,
+      "fit_seed": 376864805
+    },
+    {
+      "train_seed": 935453068,
+      "test_seed": 2024010680,
+      "fit_seed": 347520406
+    },
+    {
+      "train_seed": 4290037935,
+      "test_seed": 4053156483,
+      "fit_seed": 44711924
+    },
+    {
+      "train_seed": 2893740561,
+      "test_seed": 2405910358,
+      "fit_seed": 784155547
+    },
+    {
+      "train_seed": 3457725696,
+      "test_seed": 2466835594,
+      "fit_seed": 3368578669
+    },
+    {
+      "train_seed": 1837866219,
+      "test_seed": 2633625095,
+      "fit_seed": 264658483
+    },
+    {
+      "train_seed": 4117405199,
+      "test_seed": 1335329636,
+      "fit_seed": 690697805
+    },
+    {
+      "train_seed": 3642326149,
+      "test_seed": 2659518295,
+      "fit_seed": 3931469724
+    },
+    {
+      "train_seed": 498999476,
+      "test_seed": 3739025336,
+      "fit_seed": 1826563438
+    },
+    {
+      "train_seed": 3999513193,
+      "test_seed": 2153652578,
+      "fit_seed": 3460600197
+    },
+    {
+      "train_seed": 2663726394,
+      "test_seed": 816405419,
+      "fit_seed": 3266922517
+    },
+    {
+      "train_seed": 3279862889,
+      "test_seed": 2352838212,
+      "fit_seed": 2349682105
+    },
+    {
+      "train_seed": 2257714754,
+      "test_seed": 3711575716,
+      "fit_seed": 2683171925
+    },
+    {
+      "train_seed": 4123508938,
+      "test_seed": 2393836141,
+      "fit_seed": 1388045979
+    },
+    {
+      "train_seed": 469984325,
+      "test_seed": 3690253159,
+      "fit_seed": 1847472157
+    },
+    {
+      "train_seed": 3009819262,
+      "test_seed": 2317072873,
+      "fit_seed": 994456547
+    },
+    {
+      "train_seed": 1032457967,
+      "test_seed": 864406738,
+      "fit_seed": 3559531514
+    },
+    {
+      "train_seed": 2397191694,
+      "test_seed": 1172147903,
+      "fit_seed": 2379070676
+    },
+    {
+      "train_seed": 2968330044,
+      "test_seed": 1338759700,
+      "fit_seed": 1459226704
+    },
+    {
+      "train_seed": 1902424011,
+      "test_seed": 1311328584,
+      "fit_seed": 804133394
+    },
+    {
+      "train_seed": 1494195922,
+      "test_seed": 181437923,
+      "fit_seed": 1358534401
+    },
+    {
+      "train_seed": 1632467781,
+      "test_seed": 26213652,
+      "fit_seed": 1005272556
+    },
+    {
+      "train_seed": 2888577185,
+      "test_seed": 1103639228,
+      "fit_seed": 3900048548
+    },
+    {
+      "train_seed": 4024386758,
+      "test_seed": 3775473406,
+      "fit_seed": 2577117671
+    },
+    {
+      "train_seed": 1260995706,
+      "test_seed": 1286856462,
+      "fit_seed": 61666884
+    },
+    {
+      "train_seed": 3640452335,
+      "test_seed": 277491663,
+      "fit_seed": 820501215
+    },
+    {
+      "train_seed": 2385138415,
+      "test_seed": 3698916623,
+      "fit_seed": 77905044
+    },
+    {
+      "train_seed": 2167522587,
+      "test_seed": 1379207721,
+      "fit_seed": 1868733379
+    },
+    {
+      "train_seed": 2938459781,
+      "test_seed": 2579616299,
+      "fit_seed": 726647970
+    },
+    {
+      "train_seed": 1926231289,
+      "test_seed": 400225522,
+      "fit_seed": 2171922369
+    },
+    {
+      "train_seed": 2407103990,
+      "test_seed": 546487914,
+      "fit_seed": 2094452556
+    },
+    {
+      "train_seed": 386251960,
+      "test_seed": 230980943,
+      "fit_seed": 220948165
+    },
+    {
+      "train_seed": 276694492,
+      "test_seed": 4074045505,
+      "fit_seed": 3933148352
+    },
+    {
+      "train_seed": 1237128978,
+      "test_seed": 3920166705,
+      "fit_seed": 586006543
+    },
+    {
+      "train_seed": 4198984353,
+      "test_seed": 4214067865,
+      "fit_seed": 555321522
+    },
+    {
+      "train_seed": 1497705291,
+      "test_seed": 1221442001,
+      "fit_seed": 281706691
+    },
+    {
+      "train_seed": 1041903587,
+      "test_seed": 1774258159,
+      "fit_seed": 2878469876
+    },
+    {
+      "train_seed": 2739926050,
+      "test_seed": 1856580306,
+      "fit_seed": 126543786
+    },
+    {
+      "train_seed": 1957526680,
+      "test_seed": 3113138345,
+      "fit_seed": 1554248171
+    },
+    {
+      "train_seed": 395884040,
+      "test_seed": 2819376482,
+      "fit_seed": 1693198217
+    },
+    {
+      "train_seed": 1968276964,
+      "test_seed": 2347301058,
+      "fit_seed": 3575907404
+    },
+    {
+      "train_seed": 364357928,
+      "test_seed": 1058297909,
+      "fit_seed": 2315785940
+    },
+    {
+      "train_seed": 722593226,
+      "test_seed": 1363701741,
+      "fit_seed": 4028373212
+    },
+    {
+      "train_seed": 2712191182,
+      "test_seed": 1997113817,
+      "fit_seed": 2910870987
+    },
+    {
+      "train_seed": 3037869698,
+      "test_seed": 2744495851,
+      "fit_seed": 577633016
+    },
+    {
+      "train_seed": 757705137,
+      "test_seed": 987845299,
+      "fit_seed": 1576153215
+    },
+    {
+      "train_seed": 3021589667,
+      "test_seed": 774619771,
+      "fit_seed": 3858678659
+    },
+    {
+      "train_seed": 208703080,
+      "test_seed": 1328192644,
+      "fit_seed": 3389851774
+    },
+    {
+      "train_seed": 2077524317,
+      "test_seed": 3668960124,
+      "fit_seed": 1184023446
+    },
+    {
+      "train_seed": 365247642,
+      "test_seed": 1874445288,
+      "fit_seed": 3880527040
+    },
+    {
+      "train_seed": 1198107122,
+      "test_seed": 2211813908,
+      "fit_seed": 3548389692
+    },
+    {
+      "train_seed": 3393663025,
+      "test_seed": 2515765459,
+      "fit_seed": 2786939238
+    },
+    {
+      "train_seed": 1091563945,
+      "test_seed": 3825110287,
+      "fit_seed": 1215302389
+    },
+    {
+      "train_seed": 2778115335,
+      "test_seed": 2507950611,
+      "fit_seed": 1650909490
+    },
+    {
+      "train_seed": 2231068690,
+      "test_seed": 2278198569,
+      "fit_seed": 618382143
+    },
+    {
+      "train_seed": 1296319371,
+      "test_seed": 2004895993,
+      "fit_seed": 2173177764
+    },
+    {
+      "train_seed": 1437681265,
+      "test_seed": 2093308307,
+      "fit_seed": 1692574681
+    },
+    {
+      "train_seed": 134159330,
+      "test_seed": 1305322706,
+      "fit_seed": 1629438709
+    },
+    {
+      "train_seed": 2475917433,
+      "test_seed": 667901114,
+      "fit_seed": 800181040
+    },
+    {
+      "train_seed": 4084343483,
+      "test_seed": 4057716907,
+      "fit_seed": 1446515722
+    },
+    {
+      "train_seed": 2703553679,
+      "test_seed": 4052991634,
+      "fit_seed": 4233538090
+    },
+    {
+      "train_seed": 1752992596,
+      "test_seed": 1530621484,
+      "fit_seed": 3991937082
+    },
+    {
+      "train_seed": 3062412496,
+      "test_seed": 1347857085,
+      "fit_seed": 2918568514
+    }
+  ],
+  "convention": "delta = 1(D <= Y)",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "checked_statistics": 459,
+  "absolute_tolerance": 1e-12,
+  "max_differences": {
+    "mean": 0.0,
+    "se": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_rounds": 0.0
+  },
+  "status": "passed"
+}

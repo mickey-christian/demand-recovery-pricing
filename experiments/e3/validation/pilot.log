@@ -1,0 +1,53 @@
+E3: 9 scenarios, rounds 1..5, data_source=csv, signature=70e793cf839755bb2156ef0f12e9e5396f7221731b4dd264af6d08d059df3647
+S02 round=001 complete, 47.39s, training_warnings=0
+S02 round=002 complete, 47.68s, training_warnings=0
+S02 round=003 complete, 48.97s, training_warnings=0
+S02 round=004 complete, 49.95s, training_warnings=0
+S10 round=001 complete, 41.92s, training_warnings=0
+S10 round=002 complete, 42.76s, training_warnings=0
+S10 round=003 complete, 43.44s, training_warnings=0
+S10 round=004 complete, 44.73s, training_warnings=0
+S11 round=001 complete, 46.90s, training_warnings=0
+S11 round=002 complete, 47.47s, training_warnings=0
+S11 round=003 complete, 47.76s, training_warnings=0
+S11 round=004 complete, 47.18s, training_warnings=0
+S03 round=001 complete, 44.59s, training_warnings=0
+S03 round=002 complete, 45.26s, training_warnings=0
+S03 round=003 complete, 46.34s, training_warnings=0
+S03 round=004 complete, 45.92s, training_warnings=0
+S06 round=001 complete, 45.54s, training_warnings=0
+S06 round=002 complete, 46.11s, training_warnings=0
+S06 round=003 complete, 47.33s, training_warnings=0
+S06 round=004 complete, 46.79s, training_warnings=0
+S07 round=001 complete, 42.26s, training_warnings=0
+S07 round=002 complete, 42.95s, training_warnings=0
+S07 round=004 complete, 41.62s, training_warnings=0
+S07 round=003 complete, 45.44s, training_warnings=0
+S04 round=001 complete, 44.40s, training_warnings=0
+S04 round=002 complete, 45.19s, training_warnings=0
+S04 round=004 complete, 44.09s, training_warnings=0
+S04 round=003 complete, 46.05s, training_warnings=0
+S12 round=001 complete, 52.82s, training_warnings=0
+S12 round=002 complete, 55.04s, training_warnings=0
+S12 round=004 complete, 57.79s, training_warnings=0
+S12 round=003 complete, 57.46s, training_warnings=0
+S13 round=001 complete, 56.02s, training_warnings=0
+ROUND 001: all nine present (9 newly trained)
+S13 round=002 complete, 52.85s, training_warnings=0
+ROUND 002: all nine present (9 newly trained)
+S13 round=003 complete, 51.62s, training_warnings=0
+ROUND 003: all nine present (9 newly trained)
+S13 round=004 complete, 56.71s, training_warnings=0
+ROUND 004: all nine present (9 newly trained)
+S02 round=005 complete, 35.57s, training_warnings=0
+S10 round=005 complete, 26.96s, training_warnings=0
+S11 round=005 complete, 23.63s, training_warnings=0
+S03 round=005 complete, 28.92s, training_warnings=0
+S06 round=005 complete, 26.76s, training_warnings=0
+S07 round=005 complete, 25.40s, training_warnings=0
+S04 round=005 complete, 24.37s, training_warnings=0
+S12 round=005 complete, 24.54s, training_warnings=0
+S13 round=005 complete, 24.77s, training_warnings=0
+ROUND 005: all nine present (9 newly trained)
+E3 figures written to <historical-run>/pilot/figures
+COMPLETE: 45 cells, 405 metric rows. <historical-run>/pilot

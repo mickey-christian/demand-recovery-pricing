@@ -1,0 +1,20 @@
+{
+  "experiment": "E3",
+  "scenario_count": 9,
+  "rounds_per_scenario": 5,
+  "metrics_rows": 405,
+  "groups": [
+    "Overall",
+    "Low",
+    "High"
+  ],
+  "methods": [
+    "oracle",
+    "naive",
+    "censoring_aware"
+  ],
+  "checkpoints_validated": 45,
+  "public_evaluator_rechecked": true,
+  "group_weighting": "pricing 50/50; recovery weighted by identifiable censored observations",
+  "status": "passed"
+}

@@ -1,0 +1,8 @@
+E3: 9 scenarios, rounds 1..5, data_source=csv, signature=70e793cf839755bb2156ef0f12e9e5396f7221731b4dd264af6d08d059df3647
+ROUND 001: all nine present (0 newly trained)
+ROUND 002: all nine present (0 newly trained)
+ROUND 003: all nine present (0 newly trained)
+ROUND 004: all nine present (0 newly trained)
+ROUND 005: all nine present (0 newly trained)
+E3 figures written to <historical-run>/pilot/figures
+COMPLETE: 45 cells, 405 metric rows. <historical-run>/pilot

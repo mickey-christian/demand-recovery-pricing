@@ -1,0 +1,48 @@
+{
+  "experiment": "E3",
+  "schema_version": 1,
+  "scenarios": [
+    "S02",
+    "S10",
+    "S11",
+    "S03",
+    "S06",
+    "S07",
+    "S04",
+    "S12",
+    "S13"
+  ],
+  "formal_rounds": 100,
+  "recovery_folds": 3,
+  "base_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "base_shared_digest": "21514bedf36c1db8b6be30423602c79f4b2e485082a8aa4253b772283715fbf8",
+  "config_sha256": "e30291ff21059f2e8c4646168dea82003983981b853556b39e9d9fc60dc419c1",
+  "data": {
+    "source": "csv",
+    "dataset_version": "v4-20261127",
+    "dataset_sha256": "73942521c61b63b27e0c08c3a09ba1e3d41ed4b0bbd8c80f88cc8ee79e4ca8c0",
+    "manifest_sha256": "b326e356996cd206f3a8113060cb654fc6cbe72d5efc00048028bc7db20807ee"
+  },
+  "module_code_sha256": {
+    "__init__.py": "d934107e61e837807c1aca84328a2abe67c95eef5a9f34fc9e0b05b397966c2f",
+    "check.py": "6ee0402fc1ea7f01851d132a5e79c8280ad58b3b601cb24c8f7fc4109e71fe4c",
+    "common.py": "3cd206c882a53c2636328de01af1c6356feb2240cee8ab32e303aaa039acb301",
+    "data.py": "90efde7079fd4ae146087bb33015224f286b9d9107569b5f467005889c2fa9bb",
+    "plot.py": "c832db93207d8cf9b4f344aee9f6552bae5caecd1946fe85a0d148fc221d0dba",
+    "run.py": "6919a80eac17fd108d589935ca60bc433be0b78f6108a65b4fc86ad5bfad1b4c",
+    "summarize.py": "95ab62de3963fadfe81a65e91bab0485d8aa946290740d9710c7871301185804",
+    "tests.py": "da9885841068f5021486af516109aefaf80ad0f4e4e1311c77256c3c600e3f98"
+  },
+  "runtime": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.2.2",
+    "PyYAML": "6.0.1",
+    "matplotlib": "3.8.0",
+    "joblib": "1.2.0",
+    "threadpoolctl": "2.2.0"
+  },
+  "run_signature": "70e793cf839755bb2156ef0f12e9e5396f7221731b4dd264af6d08d059df3647"
+}

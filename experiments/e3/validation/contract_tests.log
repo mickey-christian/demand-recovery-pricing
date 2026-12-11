@@ -1,0 +1,12 @@
+test_all_nine_scenarios_are_required (experiments.e3.tests.E3ContractTests.test_all_nine_scenarios_are_required) ... ok
+test_ci_uses_repeat_level_t_uncertainty (experiments.e3.tests.E3ContractTests.test_ci_uses_repeat_level_t_uncertainty) ... ok
+test_corrupt_and_foreign_checkpoints_are_rejected (experiments.e3.tests.E3ContractTests.test_corrupt_and_foreign_checkpoints_are_rejected) ... ok
+test_duplicate_or_missing_group_cannot_pass (experiments.e3.tests.E3ContractTests.test_duplicate_or_missing_group_cannot_pass) ... ok
+test_one_round_does_not_fabricate_a_confidence_interval (experiments.e3.tests.E3ContractTests.test_one_round_does_not_fabricate_a_confidence_interval) ... ok
+test_profit_ratio_is_ratio_of_means (experiments.e3.tests.E3ContractTests.test_profit_ratio_is_ratio_of_means) ... ok
+test_recovery_is_not_unweighted_group_average (experiments.e3.tests.E3ContractTests.test_recovery_is_not_unweighted_group_average) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.015s
+
+OK

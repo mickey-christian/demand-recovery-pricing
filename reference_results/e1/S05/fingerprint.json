@@ -1,0 +1,2722 @@
+{
+ "scenario_id": "S05",
+ "rounds": 100,
+ "package": {
+  "config_sha256": "e3c56bf747e61ca2",
+  "integrity_digest": "21514bedf36c1db8b6be30423602c79f4b2e485082a8aa4253b772283715fbf8",
+  "versions": {
+   "python": "3.12.14",
+   "numpy": "2.3.5",
+   "pandas": "3.0.1",
+   "scipy": "1.18.1",
+   "sklearn": "1.9.1",
+   "yaml": "6.0.4"
+  }
+ },
+ "methods": [
+  "naive",
+  "censoring_aware"
+ ],
+ "cells": [
+  {
+   "scenario_id": "S05",
+   "round_id": 1,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720993,
+   "price_sha256": "82dfcc97c70e2b4e",
+   "profit_mean": 2.115545
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 1,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.763313,
+   "price_sha256": "ffc7ab2149df46a3",
+   "profit_mean": 2.093601
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 1,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.862603,
+   "price_sha256": "7885ce53bcd90b7b",
+   "profit_mean": 1.975378
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 2,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722392,
+   "price_sha256": "36ebced7b7c5ef50",
+   "profit_mean": 2.126088
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 2,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.791215,
+   "price_sha256": "c95a9f8e9acb6273",
+   "profit_mean": 2.087769
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 2,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.816217,
+   "price_sha256": "3df2a81b0ff96bba",
+   "profit_mean": 2.059936
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 3,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.719898,
+   "price_sha256": "7805b02a33c3a7e1",
+   "profit_mean": 2.131768
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 3,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.787539,
+   "price_sha256": "f29c5724819f46a9",
+   "profit_mean": 2.087603
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 3,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.755406,
+   "price_sha256": "dd77e9fc137d3f2c",
+   "profit_mean": 2.101317
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 4,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723259,
+   "price_sha256": "5e537c965f480264",
+   "profit_mean": 2.124742
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 4,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.913202,
+   "price_sha256": "0624a450474a4c93",
+   "profit_mean": 1.884483
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 4,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.823158,
+   "price_sha256": "498b48716ef71f9e",
+   "profit_mean": 2.043298
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 5,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720749,
+   "price_sha256": "dbf2d8feb799de64",
+   "profit_mean": 2.123859
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 5,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.653561,
+   "price_sha256": "3daf3629a68a35ee",
+   "profit_mean": 2.070643
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 5,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.706321,
+   "price_sha256": "d1eef3aca1a36ad6",
+   "profit_mean": 2.082218
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 6,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723688,
+   "price_sha256": "f1e6cedca0488772",
+   "profit_mean": 2.126066
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 6,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.849256,
+   "price_sha256": "d899555d3279ee52",
+   "profit_mean": 2.00616
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 6,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.840223,
+   "price_sha256": "a8e8516a1c232dbc",
+   "profit_mean": 2.026573
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 7,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.719349,
+   "price_sha256": "2a46b8fc043ea676",
+   "profit_mean": 2.129639
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 7,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.813229,
+   "price_sha256": "5fa861748fad69dc",
+   "profit_mean": 2.062071
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 7,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.892729,
+   "price_sha256": "e3c01573fd126ac6",
+   "profit_mean": 1.932196
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 8,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.724355,
+   "price_sha256": "1cf70b840635192a",
+   "profit_mean": 2.12726
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 8,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.762255,
+   "price_sha256": "9579c6652c3e3754",
+   "profit_mean": 2.099548
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 8,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.818263,
+   "price_sha256": "b4244de06b7b730c",
+   "profit_mean": 2.060194
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 9,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72276,
+   "price_sha256": "564a55750932b2ca",
+   "profit_mean": 2.121737
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 9,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.755543,
+   "price_sha256": "a5c33039cf4c4a1c",
+   "profit_mean": 2.089713
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 9,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.72608,
+   "price_sha256": "44938b36d42ef42b",
+   "profit_mean": 2.096675
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 10,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720939,
+   "price_sha256": "483e92cdd9da3012",
+   "profit_mean": 2.109744
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 10,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.802801,
+   "price_sha256": "42ee6205bcb85ae5",
+   "profit_mean": 2.055179
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 10,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.708687,
+   "price_sha256": "e662739578038373",
+   "profit_mean": 2.091848
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 11,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720961,
+   "price_sha256": "b0c31ce1d5128242",
+   "profit_mean": 2.132874
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 11,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.893559,
+   "price_sha256": "1d99e5754c36e367",
+   "profit_mean": 1.888706
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 11,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.902483,
+   "price_sha256": "b043d99605a58ba0",
+   "profit_mean": 1.87
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 12,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.719762,
+   "price_sha256": "b39405ccb00b4249",
+   "profit_mean": 2.12574
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 12,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.767508,
+   "price_sha256": "f336842ff55ad17b",
+   "profit_mean": 2.10559
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 12,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.775886,
+   "price_sha256": "1bfa57e48893aaac",
+   "profit_mean": 2.088833
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 13,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723972,
+   "price_sha256": "bd2139a8d59893dc",
+   "profit_mean": 2.120423
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 13,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.829441,
+   "price_sha256": "d00d1db84b83d146",
+   "profit_mean": 2.006084
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 13,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.817454,
+   "price_sha256": "ca6daa885c7489a9",
+   "profit_mean": 2.038516
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 14,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722723,
+   "price_sha256": "4c1aa918399e54fc",
+   "profit_mean": 2.117782
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 14,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.724679,
+   "price_sha256": "28bbc20fd7a6b166",
+   "profit_mean": 2.095678
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 14,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.782303,
+   "price_sha256": "04a27419692119ee",
+   "profit_mean": 2.060886
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 15,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721445,
+   "price_sha256": "a7c8b1338ddc8775",
+   "profit_mean": 2.127554
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 15,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.883797,
+   "price_sha256": "5f2cb309539ff45f",
+   "profit_mean": 1.914882
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 15,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.850679,
+   "price_sha256": "3666a6e92088f06e",
+   "profit_mean": 1.983444
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 16,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722568,
+   "price_sha256": "10d5e7fb72fd59e2",
+   "profit_mean": 2.123173
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 16,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.906719,
+   "price_sha256": "c6be297be15b08a4",
+   "profit_mean": 1.863174
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 16,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.910483,
+   "price_sha256": "271861d6eb711965",
+   "profit_mean": 1.857048
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 17,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723514,
+   "price_sha256": "691a3f6972f2c9ba",
+   "profit_mean": 2.121399
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 17,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.828615,
+   "price_sha256": "8a0936ee441f5513",
+   "profit_mean": 2.043212
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 17,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.821042,
+   "price_sha256": "01e0c05f83be5447",
+   "profit_mean": 2.053903
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 18,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723635,
+   "price_sha256": "8e4e2fea84a0e38f",
+   "profit_mean": 2.120401
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 18,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.797413,
+   "price_sha256": "3dd3e57c7fb17c08",
+   "profit_mean": 2.059828
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 18,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.866315,
+   "price_sha256": "68637bdd9cf221f6",
+   "profit_mean": 1.966152
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 19,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723739,
+   "price_sha256": "79b80081b1d5c028",
+   "profit_mean": 2.129926
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 19,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.811159,
+   "price_sha256": "1d664ddca28f0108",
+   "profit_mean": 2.043774
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 19,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.81783,
+   "price_sha256": "09cdd06746623bb9",
+   "profit_mean": 2.057335
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 20,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722135,
+   "price_sha256": "0175032e638107de",
+   "profit_mean": 2.133961
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 20,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.823995,
+   "price_sha256": "699100a9856d3bfb",
+   "profit_mean": 2.056435
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 20,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.838166,
+   "price_sha256": "d823c10727446881",
+   "profit_mean": 2.036094
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 21,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723097,
+   "price_sha256": "776689f628f47e8e",
+   "profit_mean": 2.12438
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 21,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.816444,
+   "price_sha256": "f11751e45d5171af",
+   "profit_mean": 2.059845
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 21,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.827709,
+   "price_sha256": "85f73a49a8247486",
+   "profit_mean": 2.045339
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 22,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722688,
+   "price_sha256": "ea5ee5914adc7bea",
+   "profit_mean": 2.125498
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 22,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.761497,
+   "price_sha256": "c758bcf12aa7ddad",
+   "profit_mean": 2.076907
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 22,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.761416,
+   "price_sha256": "47ab16a2039ffe0e",
+   "profit_mean": 2.086414
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 23,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721142,
+   "price_sha256": "bfadb2df426129d0",
+   "profit_mean": 2.132799
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 23,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.858779,
+   "price_sha256": "7f8f176316cad440",
+   "profit_mean": 1.967621
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 23,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.884332,
+   "price_sha256": "b7e654081289d4e2",
+   "profit_mean": 1.941095
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 24,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720451,
+   "price_sha256": "a39e3e8113ccd71a",
+   "profit_mean": 2.124419
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 24,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.734642,
+   "price_sha256": "321f1b83dbeb0bea",
+   "profit_mean": 2.110854
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 24,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.775062,
+   "price_sha256": "a8dc9b65db6fa942",
+   "profit_mean": 2.086664
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 25,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721174,
+   "price_sha256": "d7e5beaad1ec0f6c",
+   "profit_mean": 2.123923
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 25,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.880356,
+   "price_sha256": "701a67adb5e632ac",
+   "profit_mean": 1.950806
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 25,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.872385,
+   "price_sha256": "db463f4cc010ed21",
+   "profit_mean": 1.967972
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 26,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723878,
+   "price_sha256": "945ffc22e2639afa",
+   "profit_mean": 2.123488
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 26,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.810219,
+   "price_sha256": "75b96470d64cc90b",
+   "profit_mean": 2.06135
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 26,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.808447,
+   "price_sha256": "b1d655b107b5eb0d",
+   "profit_mean": 2.057685
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 27,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.725125,
+   "price_sha256": "a4d8b6a234cc483b",
+   "profit_mean": 2.118283
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 27,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.775022,
+   "price_sha256": "c5f228d34dad18c2",
+   "profit_mean": 2.086839
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 27,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.833123,
+   "price_sha256": "7bede5fe36b5076e",
+   "profit_mean": 2.027221
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 28,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722201,
+   "price_sha256": "d4bec1c8534d6df5",
+   "profit_mean": 2.123898
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 28,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.852781,
+   "price_sha256": "e3e783b471d656fc",
+   "profit_mean": 2.001703
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 28,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.482658,
+   "price_sha256": "e948c62bbdd035c7",
+   "profit_mean": 1.789962
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 29,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722044,
+   "price_sha256": "705bd5b32becd2c4",
+   "profit_mean": 2.128762
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 29,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.809255,
+   "price_sha256": "b0be8ff8dbc9fb0f",
+   "profit_mean": 2.050471
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 29,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.817679,
+   "price_sha256": "23002067c444fb80",
+   "profit_mean": 2.044394
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 30,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720408,
+   "price_sha256": "2d56b8e41b93e891",
+   "profit_mean": 2.121741
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 30,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.888213,
+   "price_sha256": "4de90977e4dbd3b5",
+   "profit_mean": 1.939051
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 30,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.897757,
+   "price_sha256": "d0d2177a75d2877c",
+   "profit_mean": 1.918584
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 31,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.718617,
+   "price_sha256": "acfebf70e1382e5c",
+   "profit_mean": 2.129417
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 31,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.795821,
+   "price_sha256": "ef21a0f25a893413",
+   "profit_mean": 2.083621
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 31,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.839277,
+   "price_sha256": "3f37fff24cd85e51",
+   "profit_mean": 2.032056
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 32,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720852,
+   "price_sha256": "f2c594621573c67f",
+   "profit_mean": 2.131682
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 32,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.845939,
+   "price_sha256": "6d93c9df91b3d98f",
+   "profit_mean": 2.002224
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 32,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.850849,
+   "price_sha256": "81eb9d335ecfc682",
+   "profit_mean": 1.998226
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 33,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721978,
+   "price_sha256": "453ade769e38aa36",
+   "profit_mean": 2.117135
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 33,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.837351,
+   "price_sha256": "90adf4036f887287",
+   "profit_mean": 2.015628
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 33,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.854297,
+   "price_sha256": "6f9cd6333d5e96ed",
+   "profit_mean": 1.994511
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 34,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722452,
+   "price_sha256": "325b235221e0c878",
+   "profit_mean": 2.124522
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 34,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.891195,
+   "price_sha256": "5d949d5ac07edbf7",
+   "profit_mean": 1.93288
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 34,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.882685,
+   "price_sha256": "329fa8b380222bd9",
+   "profit_mean": 1.955796
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 35,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721307,
+   "price_sha256": "0bedd2673329f6ec",
+   "profit_mean": 2.130344
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 35,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.867834,
+   "price_sha256": "f1f25803c2079d37",
+   "profit_mean": 1.982289
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 35,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.890828,
+   "price_sha256": "c4da044fce1e23a6",
+   "profit_mean": 1.940528
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 36,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722365,
+   "price_sha256": "d13b8ae0e799266d",
+   "profit_mean": 2.127369
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 36,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.721121,
+   "price_sha256": "49f14651fa8cad27",
+   "profit_mean": 2.100313
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 36,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.815364,
+   "price_sha256": "7f9d01d98c6ceaa7",
+   "profit_mean": 2.047566
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 37,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723317,
+   "price_sha256": "1260518130218e89",
+   "profit_mean": 2.132084
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 37,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.837682,
+   "price_sha256": "9b4a178b1dd69190",
+   "profit_mean": 2.023266
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 37,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.771359,
+   "price_sha256": "02918bf6998e8a90",
+   "profit_mean": 2.100237
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 38,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723331,
+   "price_sha256": "5bd40e112b1f6bcf",
+   "profit_mean": 2.127225
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 38,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.772143,
+   "price_sha256": "f9852c6e276ced38",
+   "profit_mean": 2.101439
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 38,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.751878,
+   "price_sha256": "2f95e6d2e72fbe3f",
+   "profit_mean": 2.107247
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 39,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721802,
+   "price_sha256": "b60db3f5389b1106",
+   "profit_mean": 2.122095
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 39,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.896896,
+   "price_sha256": "c7a693ae368906dc",
+   "profit_mean": 1.915738
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 39,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.902204,
+   "price_sha256": "af16dbaabc038c87",
+   "profit_mean": 1.904962
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 40,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722552,
+   "price_sha256": "99f01070233573eb",
+   "profit_mean": 2.116128
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 40,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.863522,
+   "price_sha256": "53bb9c5f3870456b",
+   "profit_mean": 1.975488
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 40,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.879561,
+   "price_sha256": "6a2899e70fc2720b",
+   "profit_mean": 1.949355
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 41,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723849,
+   "price_sha256": "144ef2872e87db50",
+   "profit_mean": 2.131476
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 41,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.778572,
+   "price_sha256": "f395820ca5faeac8",
+   "profit_mean": 2.097975
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 41,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.819642,
+   "price_sha256": "4b5c90bafd614359",
+   "profit_mean": 2.044417
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 42,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722583,
+   "price_sha256": "c56a55e6aecec87f",
+   "profit_mean": 2.125737
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 42,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.809344,
+   "price_sha256": "8bcb922fe33f78ac",
+   "profit_mean": 2.070817
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 42,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.810236,
+   "price_sha256": "95f510c42837284d",
+   "profit_mean": 2.071352
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 43,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721236,
+   "price_sha256": "93ddc3ac0270242f",
+   "profit_mean": 2.134767
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 43,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.792981,
+   "price_sha256": "464f5828f3ca39d4",
+   "profit_mean": 2.076662
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 43,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.814697,
+   "price_sha256": "9906a9a74e8f38a9",
+   "profit_mean": 2.067655
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 44,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721707,
+   "price_sha256": "0a76e0209c65936d",
+   "profit_mean": 2.129783
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 44,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.782959,
+   "price_sha256": "f27219dbfdb5dc4d",
+   "profit_mean": 2.075482
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 44,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.77733,
+   "price_sha256": "2b0c3a5132c9cef8",
+   "profit_mean": 2.080207
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 45,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722714,
+   "price_sha256": "bbd9959067ccbc1f",
+   "profit_mean": 2.133597
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 45,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.843559,
+   "price_sha256": "4b1524a6811ac47e",
+   "profit_mean": 2.022924
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 45,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.917833,
+   "price_sha256": "9e6801579ada3f77",
+   "profit_mean": 1.853953
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 46,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721829,
+   "price_sha256": "eb08f638468a49a3",
+   "profit_mean": 2.122366
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 46,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.772325,
+   "price_sha256": "d65fa505b6b1e659",
+   "profit_mean": 2.099591
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 46,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.796048,
+   "price_sha256": "54319121c3f9eeaf",
+   "profit_mean": 2.077763
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 47,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722005,
+   "price_sha256": "6c40fa796b9274ab",
+   "profit_mean": 2.12475
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 47,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.805769,
+   "price_sha256": "0a51d9b971a7c793",
+   "profit_mean": 2.050864
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 47,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.870456,
+   "price_sha256": "4d11ab2fc88c84e2",
+   "profit_mean": 1.928492
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 48,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721597,
+   "price_sha256": "8af5c75d7e392581",
+   "profit_mean": 2.12978
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 48,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.827605,
+   "price_sha256": "1bf82f1047e3c4de",
+   "profit_mean": 2.039907
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 48,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.782209,
+   "price_sha256": "f2421ecd365cc243",
+   "profit_mean": 2.083533
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 49,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720199,
+   "price_sha256": "8a863d96297dd4dd",
+   "profit_mean": 2.124236
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 49,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.882301,
+   "price_sha256": "6dc2d46bc64b203f",
+   "profit_mean": 1.9448
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 49,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.890853,
+   "price_sha256": "b9f9f85cc4cd9bca",
+   "profit_mean": 1.920603
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 50,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720661,
+   "price_sha256": "d0e53aceef1411fc",
+   "profit_mean": 2.121967
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 50,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.821678,
+   "price_sha256": "ac06790cfd16353b",
+   "profit_mean": 2.041781
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 50,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.828969,
+   "price_sha256": "2870f9701b3e9360",
+   "profit_mean": 2.02468
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 51,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720037,
+   "price_sha256": "e62ffb32a7b01823",
+   "profit_mean": 2.122977
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 51,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.739421,
+   "price_sha256": "5f92ea1c92f30914",
+   "profit_mean": 2.103883
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 51,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.689105,
+   "price_sha256": "f262d5b9de3a3a9b",
+   "profit_mean": 2.106903
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 52,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722278,
+   "price_sha256": "d457d1a8fa7bdb56",
+   "profit_mean": 2.129196
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 52,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.888565,
+   "price_sha256": "6c9155bc8a6490a6",
+   "profit_mean": 1.896733
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 52,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.896818,
+   "price_sha256": "cc26c1bebc58e98c",
+   "profit_mean": 1.894056
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 53,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722563,
+   "price_sha256": "5554161b614eb282",
+   "profit_mean": 2.12455
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 53,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.852598,
+   "price_sha256": "60e97001a219dc71",
+   "profit_mean": 1.981435
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 53,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.790138,
+   "price_sha256": "063594f3c2f498d3",
+   "profit_mean": 2.08511
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 54,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72456,
+   "price_sha256": "9c0b9122e9b9b540",
+   "profit_mean": 2.123971
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 54,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.818123,
+   "price_sha256": "41d3a70c12f81dde",
+   "profit_mean": 2.054609
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 54,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.822446,
+   "price_sha256": "4b3c11c2c143245d",
+   "profit_mean": 2.049122
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 55,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723581,
+   "price_sha256": "e56e92b034bf47a7",
+   "profit_mean": 2.135
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 55,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.800101,
+   "price_sha256": "8c2384c7205af455",
+   "profit_mean": 2.075226
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 55,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.841914,
+   "price_sha256": "1dbfa82eda3ab8ae",
+   "profit_mean": 2.034385
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 56,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722293,
+   "price_sha256": "9444dbd6bd3afa7d",
+   "profit_mean": 2.12422
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 56,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.894803,
+   "price_sha256": "e9909d26c10bca06",
+   "profit_mean": 1.935544
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 56,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.902698,
+   "price_sha256": "afee6dff8dc9abb9",
+   "profit_mean": 1.916703
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 57,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721569,
+   "price_sha256": "be5281226454a057",
+   "profit_mean": 2.123552
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 57,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.886638,
+   "price_sha256": "eeffc7c112c3bdfa",
+   "profit_mean": 1.929168
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 57,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.89627,
+   "price_sha256": "ee98d7af8a6ad288",
+   "profit_mean": 1.912019
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 58,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.7215,
+   "price_sha256": "1fc18b23f50a1e57",
+   "profit_mean": 2.119744
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 58,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.670327,
+   "price_sha256": "801c926cba36dd6c",
+   "profit_mean": 2.044656
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 58,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.785249,
+   "price_sha256": "31527361a98d3394",
+   "profit_mean": 2.013541
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 59,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72331,
+   "price_sha256": "4ea90bdd6d005f08",
+   "profit_mean": 2.124052
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 59,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.832234,
+   "price_sha256": "b5235b279b8f1195",
+   "profit_mean": 2.034565
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 59,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.730694,
+   "price_sha256": "82e72ac6fa7c4ade",
+   "profit_mean": 2.091862
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 60,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722428,
+   "price_sha256": "7ff21dc0ab31b6ca",
+   "profit_mean": 2.120769
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 60,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.742031,
+   "price_sha256": "6d476fbf8341ca60",
+   "profit_mean": 2.10333
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 60,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.72371,
+   "price_sha256": "8945faa7da64d50e",
+   "profit_mean": 2.113198
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 61,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720286,
+   "price_sha256": "3ae90f2d30f1ef7c",
+   "profit_mean": 2.127932
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 61,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.706546,
+   "price_sha256": "9a7f31170838d216",
+   "profit_mean": 2.116232
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 61,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.797754,
+   "price_sha256": "34277ec9438e9eb7",
+   "profit_mean": 2.075192
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 62,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720052,
+   "price_sha256": "5c23fdb70b519b78",
+   "profit_mean": 2.120935
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 62,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.911899,
+   "price_sha256": "eb7970551c5a1360",
+   "profit_mean": 1.876156
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 62,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.910764,
+   "price_sha256": "6ba90f79e5ff4c10",
+   "profit_mean": 1.879305
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 63,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721996,
+   "price_sha256": "e8895ec524d8dee3",
+   "profit_mean": 2.129984
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 63,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.676576,
+   "price_sha256": "726db528442f6ca2",
+   "profit_mean": 2.103821
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 63,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.651119,
+   "price_sha256": "813756505ac3a882",
+   "profit_mean": 2.07945
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 64,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723039,
+   "price_sha256": "45d9cc6a94121dc4",
+   "profit_mean": 2.126086
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 64,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.770419,
+   "price_sha256": "7fc0d65c4e3fe6db",
+   "profit_mean": 2.103889
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 64,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.800207,
+   "price_sha256": "f98b317cfd7387d5",
+   "profit_mean": 2.076631
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 65,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721979,
+   "price_sha256": "fab270a1578fbbc3",
+   "profit_mean": 2.132201
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 65,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.737614,
+   "price_sha256": "708dc5c9f231e5b7",
+   "profit_mean": 2.12421
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 65,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.792365,
+   "price_sha256": "b16b4967294da8f9",
+   "profit_mean": 2.09117
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 66,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720499,
+   "price_sha256": "30a262df9d7015f7",
+   "profit_mean": 2.134302
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 66,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.728427,
+   "price_sha256": "5f3e9973c7d50f1f",
+   "profit_mean": 2.120469
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 66,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.7491,
+   "price_sha256": "6c44da452c9bda74",
+   "profit_mean": 2.12141
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 67,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720032,
+   "price_sha256": "127b0438ccdd0baa",
+   "profit_mean": 2.12682
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 67,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.81286,
+   "price_sha256": "be1d7be19a0eec1f",
+   "profit_mean": 2.046707
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 67,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.740707,
+   "price_sha256": "dfc40cd7fe68a247",
+   "profit_mean": 2.114201
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 68,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.719692,
+   "price_sha256": "a1e2d02e1b5e7434",
+   "profit_mean": 2.130506
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 68,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.806659,
+   "price_sha256": "67393e3abc7a6a91",
+   "profit_mean": 2.067763
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 68,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.859374,
+   "price_sha256": "08eaf8b093f1e2d7",
+   "profit_mean": 1.996048
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 69,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722979,
+   "price_sha256": "5135efd437cbec5b",
+   "profit_mean": 2.118338
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 69,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.779397,
+   "price_sha256": "58661d3c3156e583",
+   "profit_mean": 2.08729
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 69,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.832869,
+   "price_sha256": "9794cae73a9b95cd",
+   "profit_mean": 2.031547
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 70,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720921,
+   "price_sha256": "d9ee7b666f142ec5",
+   "profit_mean": 2.125926
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 70,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.860311,
+   "price_sha256": "3939cdba991700c7",
+   "profit_mean": 1.97842
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 70,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.830435,
+   "price_sha256": "ec0f50523fa20ad2",
+   "profit_mean": 2.006333
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 71,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721075,
+   "price_sha256": "272c43bbf0b89ba5",
+   "profit_mean": 2.12277
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 71,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.858952,
+   "price_sha256": "a45d856a6954f3f9",
+   "profit_mean": 1.991364
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 71,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.840979,
+   "price_sha256": "d66c8281ea2215ee",
+   "profit_mean": 2.022836
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 72,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721019,
+   "price_sha256": "f8ea47cdc760269d",
+   "profit_mean": 2.125053
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 72,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.756749,
+   "price_sha256": "d00c31e2b0ef119f",
+   "profit_mean": 2.097902
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 72,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.81346,
+   "price_sha256": "cfda8cde1b88457d",
+   "profit_mean": 2.058326
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 73,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721538,
+   "price_sha256": "3b81be7f0dee8827",
+   "profit_mean": 2.127901
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 73,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.720989,
+   "price_sha256": "b9d2d2cb87017d6f",
+   "profit_mean": 2.116821
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 73,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.748869,
+   "price_sha256": "3de8e0c442c5a982",
+   "profit_mean": 2.103047
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 74,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72194,
+   "price_sha256": "be294349aba49098",
+   "profit_mean": 2.119707
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 74,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.651693,
+   "price_sha256": "5846ce4fc2cf894d",
+   "profit_mean": 2.07996
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 74,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.712277,
+   "price_sha256": "a7fe515f07ecfb0a",
+   "profit_mean": 2.105538
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 75,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.724133,
+   "price_sha256": "45e90c024db5708d",
+   "profit_mean": 2.127594
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 75,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.764486,
+   "price_sha256": "cd2a64f04ba79e4e",
+   "profit_mean": 2.094421
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 75,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.765563,
+   "price_sha256": "01df69410899c57b",
+   "profit_mean": 2.093852
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 76,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722186,
+   "price_sha256": "f43910a071958e9f",
+   "profit_mean": 2.123512
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 76,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.777911,
+   "price_sha256": "bd6962eed94016e5",
+   "profit_mean": 2.097384
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 76,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.762456,
+   "price_sha256": "a58b28f3dc6d3141",
+   "profit_mean": 2.105481
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 77,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721497,
+   "price_sha256": "78131b8c86081985",
+   "profit_mean": 2.125676
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 77,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.879926,
+   "price_sha256": "f4d5be940c2b20bd",
+   "profit_mean": 1.947971
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 77,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.840549,
+   "price_sha256": "a6294a0add48647a",
+   "profit_mean": 2.021929
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 78,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722131,
+   "price_sha256": "d4eb1a75491232cd",
+   "profit_mean": 2.128581
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 78,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.862587,
+   "price_sha256": "1fe157cd13af3d1f",
+   "profit_mean": 1.992356
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 78,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.854808,
+   "price_sha256": "60b3e3baf8b7d171",
+   "profit_mean": 2.004772
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 79,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720559,
+   "price_sha256": "c4ebaef8161b0199",
+   "profit_mean": 2.125743
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 79,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.849686,
+   "price_sha256": "9da364ebf81463dc",
+   "profit_mean": 2.015053
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 79,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.860896,
+   "price_sha256": "13d4389eb109a489",
+   "profit_mean": 1.992869
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 80,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722967,
+   "price_sha256": "b0b562dcd9c4bb60",
+   "profit_mean": 2.130173
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 80,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.825,
+   "price_sha256": "c9eb6b7ca13dfae9",
+   "profit_mean": 2.034734
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 80,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.84031,
+   "price_sha256": "1d92c5fd11d2418c",
+   "profit_mean": 2.029204
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 81,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723186,
+   "price_sha256": "3b3a8d64def9ec4f",
+   "profit_mean": 2.135805
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 81,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.861375,
+   "price_sha256": "540b09cf5c828d17",
+   "profit_mean": 2.003643
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 81,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.854905,
+   "price_sha256": "dedb3cc3688954bd",
+   "profit_mean": 2.015412
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 82,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722432,
+   "price_sha256": "f9556601f65bc156",
+   "profit_mean": 2.124099
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 82,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.867684,
+   "price_sha256": "8ec34b6f4a0137cf",
+   "profit_mean": 1.983617
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 82,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.879202,
+   "price_sha256": "7558cbd53a1fbb9c",
+   "profit_mean": 1.961893
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 83,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722836,
+   "price_sha256": "f38722f4cdca73ef",
+   "profit_mean": 2.119959
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 83,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.802899,
+   "price_sha256": "0f9e2f81c441d6b8",
+   "profit_mean": 2.067754
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 83,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.900846,
+   "price_sha256": "c4dc94d4f1346741",
+   "profit_mean": 1.907121
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 84,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721486,
+   "price_sha256": "82193fe7529d2f77",
+   "profit_mean": 2.129589
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 84,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.666365,
+   "price_sha256": "0644f8c04cc71e48",
+   "profit_mean": 2.093991
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 84,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.685656,
+   "price_sha256": "7f97213931097c06",
+   "profit_mean": 2.100063
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 85,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.724646,
+   "price_sha256": "b7bb67ff24bb82bd",
+   "profit_mean": 2.119672
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 85,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.907567,
+   "price_sha256": "e5aabce2b668c2d8",
+   "profit_mean": 1.900183
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 85,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.950218,
+   "price_sha256": "70687f3d8dad9d6b",
+   "profit_mean": 1.789208
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 86,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720577,
+   "price_sha256": "340d2e6c99515cb8",
+   "profit_mean": 2.1218
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 86,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.836613,
+   "price_sha256": "0cf89a68f0eb7079",
+   "profit_mean": 2.010336
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 86,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.779766,
+   "price_sha256": "a999a734b475f2e5",
+   "profit_mean": 2.086306
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 87,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721271,
+   "price_sha256": "71b119a891f7041d",
+   "profit_mean": 2.125384
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 87,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.87238,
+   "price_sha256": "efe797bff1a45113",
+   "profit_mean": 1.97754
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 87,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.906625,
+   "price_sha256": "08befe8032314d1b",
+   "profit_mean": 1.904289
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 88,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72014,
+   "price_sha256": "b7ae895468549e93",
+   "profit_mean": 2.126439
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 88,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.74159,
+   "price_sha256": "c3cca4a95401597d",
+   "profit_mean": 2.109719
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 88,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.725666,
+   "price_sha256": "ce27bebc5a6ac6b3",
+   "profit_mean": 2.114421
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 89,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.720495,
+   "price_sha256": "236bc21be56ab2b5",
+   "profit_mean": 2.122461
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 89,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.865892,
+   "price_sha256": "9d45dc43f99277c5",
+   "profit_mean": 1.969254
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 89,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.930604,
+   "price_sha256": "162275c63d8a2361",
+   "profit_mean": 1.83066
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 90,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721974,
+   "price_sha256": "3df842ec157e2382",
+   "profit_mean": 2.123414
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 90,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.822828,
+   "price_sha256": "0cc9c40aa37c3164",
+   "profit_mean": 2.032723
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 90,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.846356,
+   "price_sha256": "633bcef519353023",
+   "profit_mean": 2.001837
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 91,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72233,
+   "price_sha256": "a1fdb7d9b0a883a1",
+   "profit_mean": 2.124234
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 91,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.767116,
+   "price_sha256": "7492be822a81cb70",
+   "profit_mean": 2.098828
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 91,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.829597,
+   "price_sha256": "00a2f4acdeec04da",
+   "profit_mean": 2.019778
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 92,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.724272,
+   "price_sha256": "2bd008f8abd7f521",
+   "profit_mean": 2.131136
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 92,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.822838,
+   "price_sha256": "ec837129d76b125f",
+   "profit_mean": 2.060098
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 92,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.820389,
+   "price_sha256": "8eebb9ac8675548b",
+   "profit_mean": 2.060424
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 93,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.719241,
+   "price_sha256": "90bc504561af2973",
+   "profit_mean": 2.126423
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 93,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.724485,
+   "price_sha256": "39be88c4c1a65e6d",
+   "profit_mean": 2.115029
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 93,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.774967,
+   "price_sha256": "04795ac855dda8a0",
+   "profit_mean": 2.096126
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 94,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722179,
+   "price_sha256": "8d541c53d7d0e199",
+   "profit_mean": 2.126425
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 94,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.826425,
+   "price_sha256": "5a1da83cd9752450",
+   "profit_mean": 2.016163
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 94,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.833149,
+   "price_sha256": "9b22c1793e810954",
+   "profit_mean": 2.024057
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 95,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.723313,
+   "price_sha256": "b45357dfb899559f",
+   "profit_mean": 2.126872
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 95,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.796913,
+   "price_sha256": "99c8eb3ccac19cbd",
+   "profit_mean": 2.083662
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 95,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.812189,
+   "price_sha256": "8f6b9d1827eccde2",
+   "profit_mean": 2.06607
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 96,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72597,
+   "price_sha256": "6d314170b2c47b44",
+   "profit_mean": 2.126869
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 96,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.749344,
+   "price_sha256": "f97b8cab29296a75",
+   "profit_mean": 2.101733
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 96,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.829622,
+   "price_sha256": "810f49401ac0ae48",
+   "profit_mean": 2.009801
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 97,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72334,
+   "price_sha256": "d5c44b88065da75b",
+   "profit_mean": 2.129177
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 97,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.881645,
+   "price_sha256": "dbf4dd77701afcdc",
+   "profit_mean": 1.940237
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 97,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.872762,
+   "price_sha256": "eefeaa48702a7377",
+   "profit_mean": 1.965073
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 98,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.72034,
+   "price_sha256": "a7dec57782cfa861",
+   "profit_mean": 2.124761
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 98,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.785415,
+   "price_sha256": "3579703915553c36",
+   "profit_mean": 2.069928
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 98,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.813044,
+   "price_sha256": "2f5ae4dff9cd88f5",
+   "profit_mean": 2.040616
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 99,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.721885,
+   "price_sha256": "c4a016c1f2ca974b",
+   "profit_mean": 2.122773
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 99,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.866794,
+   "price_sha256": "f5ae2b2f99f9aeae",
+   "profit_mean": 1.966099
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 99,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.879306,
+   "price_sha256": "b94cc071346c57d8",
+   "profit_mean": 1.944978
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 100,
+   "method": "oracle",
+   "n": 2000,
+   "price_mean": 0.722379,
+   "price_sha256": "048de6319c8691ed",
+   "profit_mean": 2.129453
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 100,
+   "method": "naive",
+   "n": 2000,
+   "price_mean": 0.715918,
+   "price_sha256": "524803c4fbceffdb",
+   "profit_mean": 2.123623
+  },
+  {
+   "scenario_id": "S05",
+   "round_id": 100,
+   "method": "censoring_aware",
+   "n": 2000,
+   "price_mean": 0.714196,
+   "price_sha256": "4ce3549fd182979f",
+   "profit_mean": 2.124706
+  }
+ ]
+}
