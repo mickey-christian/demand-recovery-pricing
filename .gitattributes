@@ -1,0 +1,2 @@
+# Preserve the original bytes of all imported files, including hash-protected source.
+* -text

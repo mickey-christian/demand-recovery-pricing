@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+/data/
+/results/
+/experiments/e42/data/
+/experiments/e42/results/
+*.tmp
+.env
+.env.*
+
+# Additional local environments and generated outputs
+.venv-*/
+/experiments/e42/.venv/
+/investigation/results/
+.coverage
+htmlcov/
+*.log.local
