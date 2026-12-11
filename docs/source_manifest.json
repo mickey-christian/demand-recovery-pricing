@@ -1,0 +1,870 @@
+{
+  "data_loader.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\data_loader.py",
+    "sha256": "54a9c327ffbc5fbf1818472f84970c8b30fcc0cdd2c2ab700fb1a6438c656bb7"
+  },
+  "docs/baseline_v4/FIXES.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\FIXES.md",
+    "sha256": "140a2845b4b054e1ef1541d955cb3883d2589f67a199e5fae198c2b2edcebf31"
+  },
+  "integrity.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\integrity.json",
+    "sha256": "edf8b551989427a8351d87b4c263681109af6672e0113a0b469541740a606693"
+  },
+  "docs/baseline_v4/README.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\README.md",
+    "sha256": "2d54c21c843ff939dd0d2450387f23fcc6e805f763b2c673d591d9df90c22b07"
+  },
+  "requirements-dev.txt": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\requirements-dev.txt",
+    "sha256": "3decd99c850a5cb962ed1a9386f4d9af241e454021c905692fbc1ce9f6a702cd"
+  },
+  "requirements.lock": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\requirements.lock",
+    "sha256": "04019aed11a49b3a6431164e5372ff59f41f3faa4d2627386342be4f15382fd3"
+  },
+  "requirements.txt": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\requirements.txt",
+    "sha256": "c248c242deee9004aadad92c1e2bae817d14006876189b8018dbe0cbcc03647f"
+  },
+  "docs/baseline_v4/RESULTS.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\RESULTS.md",
+    "sha256": "d1d39a60498d42d0fd1b575b897769894c2512f3cc88d2c4f3017717fddbb192"
+  },
+  "run_e0.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\run_e0.py",
+    "sha256": "749a26a8eea634575438bab399381f8aaa94741d6f2eb243ce253c81f2618521"
+  },
+  "run_scenario.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\run_scenario.py",
+    "sha256": "fe48d2ae33fd3294342ff22ffb76d32eda5e0a70a63afbcd8b6c198b606a52f5"
+  },
+  "config/paper.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\paper.yaml",
+    "sha256": "e30291ff21059f2e8c4646168dea82003983981b853556b39e9d9fc60dc419c1"
+  },
+  "config/dev/baseline.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\baseline.yaml",
+    "sha256": "a18d4efb8f44fc2d7967628d0d6492b70f6ff7301f8b6e99d9d8f608adadd64f"
+  },
+  "config/dev/c03.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\c03.yaml",
+    "sha256": "35a6cd174257d32f04cb000a5b5d15b054797029e6c11c4d93f793408e35de0a"
+  },
+  "config/dev/c1.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\c1.yaml",
+    "sha256": "1ee9383aa9bb98d5994e40562f2eb4ec48e53cc361ef13b48d283c616e6770fc"
+  },
+  "config/dev/c15.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\c15.yaml",
+    "sha256": "a7aea5b17be9af741e248120e8f4e71dbe8ede96b6745fd9812928123db6c151"
+  },
+  "config/dev/c2.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\c2.yaml",
+    "sha256": "b2f01e21be81b7f0c1f8cba6cfd7e179b8fa2df40207ff2b4b2ade1cc1badbaa"
+  },
+  "config/dev/dr_ok.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\dr_ok.yaml",
+    "sha256": "c4278bd14b0c684b978bfa7d035623ad9a2a67ed7e97724c5ecba3950f0ea315"
+  },
+  "config/dev/dr_ok3.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\dr_ok3.yaml",
+    "sha256": "bd9c180143e471565519b45760adbd419d5cbf5f088dd3a6a1029e23c3eeb699"
+  },
+  "config/dev/fixed.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\fixed.yaml",
+    "sha256": "668840815e237dc27b20ba47b089c9c67a18190aa898d901141493a6e6cbcaf3"
+  },
+  "config/dev/fixed3.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\fixed3.yaml",
+    "sha256": "3e63fdd741748b6cd4d275609545b52637611354a65893c43b2a1c163b149031"
+  },
+  "config/dev/paper_q1.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\paper_q1.yaml",
+    "sha256": "d591e8a8f45a37b592ade35ced76e90d422ecfee431b964a50703fc8ce2c67a5"
+  },
+  "config/dev/paper_q2.yaml": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\config\\dev\\paper_q2.yaml",
+    "sha256": "294565ce9246606686e5e380e4dac9bf383cb6cdf3ecb37347fdda2950943e3c"
+  },
+  "docs/协作契约.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\docs\\协作契约.md",
+    "sha256": "cd949671fec29353ddd5d1cbb35e5365dab6b576731861a428b80d8e8dc58718"
+  },
+  "docs/实验手册.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\docs\\实验手册.md",
+    "sha256": "cc9d0f033c5fcfc35b4294db53ebbca824f3e5247af243f7cfdc6dde9003b753"
+  },
+  "investigation/ablation.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\investigation\\ablation.py",
+    "sha256": "c798b8dfdc61ba85993b6270d43f2ba83953bd8367334a12dabe6a81d2dcaa51"
+  },
+  "investigation/c_sweep.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\investigation\\c_sweep.py",
+    "sha256": "f6677592ba2e00881b09dbd7305f820a3e586c8763095254103f5bcdd566413a"
+  },
+  "investigation/FINDINGS.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\investigation\\FINDINGS.md",
+    "sha256": "2d9b73e4489bed673b40c79a961c17b04fa5805f81ad1c90777c5c57626663e9"
+  },
+  "investigation/ideal_naive.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\investigation\\ideal_naive.py",
+    "sha256": "586a609efc32c5ed1cfd976bef29ce0a2cee87f7d3981a32cd6ae9b798f4038b"
+  },
+  "investigation/naive_boundary.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\investigation\\naive_boundary.py",
+    "sha256": "959c45e97b6f38fdf9a10c7322f9a3e8a83c5eeac2e8d334cea7a8adedd65e0d"
+  },
+  "investigation/q_quality.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\investigation\\q_quality.py",
+    "sha256": "3a84643e6e5def2d76a2b02efae3369d2b2d804be375247a558b2a2a35b98a8b"
+  },
+  "investigation/REVISED_PLAN.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\investigation\\REVISED_PLAN.md",
+    "sha256": "f3be76584bebc36c87f3cb152bcfa8c92f5f62a6f96b6a80957ffdd09165dd64"
+  },
+  "methods/example_constant.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\methods\\example_constant.py",
+    "sha256": "4a2c0179492da03d302407fb5357ed4fe0558c0c24fa9b85bc65d43555ccb3a6"
+  },
+  "pricing_sim/api.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\api.py",
+    "sha256": "8c508f112caf866739aae3b829a0b7ef0124de0757c3682a2b4720a99d09f70a"
+  },
+  "pricing_sim/data_store.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\data_store.py",
+    "sha256": "1f07b1c6e9ec33f0b95dc3113892b9be1c5ce5b506bf96d65d5743a5780130fc"
+  },
+  "pricing_sim/diagnostics.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\diagnostics.py",
+    "sha256": "295ad7a9fd0d1be556a130e43eec6cfbafe585f3575f1c0523ec9b9b67559300"
+  },
+  "pricing_sim/evaluation.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\evaluation.py",
+    "sha256": "d80d179401d11f2a6511c2608c874e64cfdbad168f055fa9cf90b6212b368b00"
+  },
+  "pricing_sim/integrity.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\integrity.py",
+    "sha256": "a2a3b135bd7474f8e403247d2a8e21cce4401bd436407a85897b103987872ba6"
+  },
+  "pricing_sim/learning.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\learning.py",
+    "sha256": "893329df3b49c59a2432d35400a2978e334701660b8f956292ee14db0d7c0ca9"
+  },
+  "pricing_sim/pipeline.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\pipeline.py",
+    "sha256": "4133739890a83c03239e4cc70bae5002557b8a7226b43cdc24b4e58c7efbe035"
+  },
+  "pricing_sim/scenarios.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\scenarios.py",
+    "sha256": "f20cb9e57d173c831a9dce5a8440150d7c4bc5e74a2044addbb70c112b93fce7"
+  },
+  "pricing_sim/simulation.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\simulation.py",
+    "sha256": "2b7082b2c1c83d69146291fedb4f4e82bca5747e6741ccbc66a7be100f1dea90"
+  },
+  "pricing_sim/survival.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\survival.py",
+    "sha256": "7d23b4f8476d19ef1dddbb4fbd49c0db1f84aa832099898c14860c455d845e2d"
+  },
+  "pricing_sim/__init__.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\__init__.py",
+    "sha256": "f8a63c3840f6cf80bc48c521b363d651fa1d82fc362f2316369bd33ee2a776c3"
+  },
+  "pricing_sim/methods/censored_poisson.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\methods\\censored_poisson.py",
+    "sha256": "feb9d78deed63c1926834e3c3f79ea19a13e021f9ae43eb703fc8fe47a52831e"
+  },
+  "pricing_sim/methods/__init__.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\pricing_sim\\methods\\__init__.py",
+    "sha256": "729bb29ac5dcada2f0f7c282368e6249a197f41f8a83035182fae3b120c8e473"
+  },
+  "scripts/check_convention.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\scripts\\check_convention.py",
+    "sha256": "e8ce29f9228c156056328e519c66aad79d045ac58bfc4f5f38e09b8ded680590"
+  },
+  "scripts/recovery_oof.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\scripts\\recovery_oof.py",
+    "sha256": "bcd0a184d6cb7d6024fdd2819e9646783a545c8fe1093bc213500315c53821dc"
+  },
+  "scripts/summarize_experiment.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\scripts\\summarize_experiment.py",
+    "sha256": "40ff95635fd70cf0c5be8bd2bc34a21071ea1ca709ad7cdef427a43afac0213f"
+  },
+  "scripts/validate_submission.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\scripts\\validate_submission.py",
+    "sha256": "b4762a025cba6bb6a8d11772dd666b882d4c56db08c991b23b082ae30f6a396d"
+  },
+  "tests/test_convention.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\tests\\test_convention.py",
+    "sha256": "1e3af49bf6edbbd902e0520d81ea679ae2bb5b2db69599a371b025344b0d5353"
+  },
+  "tests/test_end_to_end.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\tests\\test_end_to_end.py",
+    "sha256": "eeaa556cef12f721acf5f25cc4e9ebed94376583fdb06bb9677bb64e3b700c38"
+  },
+  "tests/test_q_oof.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\tests\\test_q_oof.py",
+    "sha256": "b370dbf5a5ce8c7c7a8e480528d82d21c3e7f8d06e18d7cc45b62397f5eab528"
+  },
+  "tests/test_scenario_consistency.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\tests\\test_scenario_consistency.py",
+    "sha256": "4026f79c0eed79276280596e3235bb3bdb78ab6b17300cf3cb2b04893e37497f"
+  },
+  "tests/test_survival.py": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\tests\\test_survival.py",
+    "sha256": "feb0e28eae784d32491b94280ea4724b63a3fc56077dbbe901c4383d07f90d23"
+  },
+  "reference_results/e0/diagnostics.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\e0-official\\diagnostics.json",
+    "sha256": "b1cd7c55757c133355c0f0702592eafe8bbba825c114e141090df92c22d3ceac"
+  },
+  "reference_results/e0/metrics_per_run.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\e0-official\\metrics_per_run.csv",
+    "sha256": "3ba61e0e05d188fa2bd0f693a1e551456f87cdf32d5894f734b8f59a66571acb"
+  },
+  "reference_results/e0/metrics_summary.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\e0-official\\metrics_summary.csv",
+    "sha256": "4e1bb48c37072afcf190499c97693aab7e72e20390a30d6785bf109d5089ee9e"
+  },
+  "reference_results/e0/run_manifest.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\e0-official\\run_manifest.json",
+    "sha256": "77c115605e1414825121f82790d3f29745949b892f11189bc0d7af1526e9e708"
+  },
+  "reference_results/e1/e1_gap.png": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\e1_gap.png",
+    "sha256": "df09cca51c387b1609db8bd40b71daecadd7ee7f55d1f522ee18dc229ce47aae"
+  },
+  "reference_results/e1/recovery_oof.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\recovery_oof.csv",
+    "sha256": "eb065a55da059974f7124c2eb03a52dd413953ad1e9c9c39f59694b7fea14b33"
+  },
+  "reference_results/e1/REPORT.md": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\REPORT.md",
+    "sha256": "d250ebe16a16ef28d091aa96a41bdbf7816b0c269408c57e289915ba1b4d55d2"
+  },
+  "reference_results/e1/summary.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\summary.csv",
+    "sha256": "e3311d358c6940b0051e6090b4bfb406a9d9bb588e1a3e0beae1d8d1c5fdfbf9"
+  },
+  "reference_results/e1/S01/fingerprint.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S01\\fingerprint.json",
+    "sha256": "e2962dc209c0ab1a23e1a11339e0a5790d33ba81efa6a99e4b174872ff73a9b9"
+  },
+  "reference_results/e1/S01/metrics_per_run.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S01\\metrics_per_run.csv",
+    "sha256": "6c19ef3a2fb451d3fe6cfcbbfcf20cace70eacffa4f566c12b0bb43666438d2c"
+  },
+  "reference_results/e1/S01/metrics_summary.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S01\\metrics_summary.csv",
+    "sha256": "662986aa7c8f264847f4d6443f44c72f7e0a68579f8a79b43ccaa74828675ca9"
+  },
+  "reference_results/e1/S01/recovery.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S01\\recovery.csv",
+    "sha256": "3b44d1b844e74836239acd604aa4a6af5cc318452b8d875bba0c935e4dcfc18f"
+  },
+  "reference_results/e1/S02/fingerprint.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S02\\fingerprint.json",
+    "sha256": "350de28a70e101624053d9145ad59106dc84570a15e2b72c6905b137c509e4b4"
+  },
+  "reference_results/e1/S02/metrics_per_run.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S02\\metrics_per_run.csv",
+    "sha256": "a2b0295d4493cf44a70d11080578a06bd9bff1f5c2e7a79820d1887974d0ed78"
+  },
+  "reference_results/e1/S02/metrics_summary.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S02\\metrics_summary.csv",
+    "sha256": "a164d26d7ce5c5641080790771ee5b50ec337b5341cfc89c3b65b73537b3c788"
+  },
+  "reference_results/e1/S02/recovery.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S02\\recovery.csv",
+    "sha256": "dcb77deb490d834f15747e05a3f35e18a3f0f51ee26d211e183752662e66d1bf"
+  },
+  "reference_results/e1/S03/fingerprint.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S03\\fingerprint.json",
+    "sha256": "3faa8b5db66f6e117a51a1e04796664ab431a4a84b8564b50a43c69ec974ed0d"
+  },
+  "reference_results/e1/S03/metrics_per_run.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S03\\metrics_per_run.csv",
+    "sha256": "9e11cc941c3ca1f95035fe94328c5c1d84ef831693806551f93c33ed9c407e9b"
+  },
+  "reference_results/e1/S03/metrics_summary.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S03\\metrics_summary.csv",
+    "sha256": "d99ee7c93af0c02f1372803ea0b9741320476877c31c330c932594d9bc36732e"
+  },
+  "reference_results/e1/S03/recovery.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S03\\recovery.csv",
+    "sha256": "b32c5487f35fbb5362ea806fe89fab495543119e7227a514073724626f0abf9e"
+  },
+  "reference_results/e1/S04/fingerprint.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S04\\fingerprint.json",
+    "sha256": "8964575fc394c181fd72e5b203c7f76e35be6dc6fd46cfb05ecf2225c4c581a3"
+  },
+  "reference_results/e1/S04/metrics_per_run.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S04\\metrics_per_run.csv",
+    "sha256": "924addd07e8512f657c8726a0d67691de190a30cb6b52177d3d99f5d31435378"
+  },
+  "reference_results/e1/S04/metrics_summary.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S04\\metrics_summary.csv",
+    "sha256": "1f90afebceb0cf4b56e0c85e34d4b16a88626da8acaf8ce6130a0a664f9ca296"
+  },
+  "reference_results/e1/S04/recovery.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S04\\recovery.csv",
+    "sha256": "c19ce0aa09eaa961d04af3d6977b701bba7bf2a25336927f772f4bdfa601cbef"
+  },
+  "reference_results/e1/S05/fingerprint.json": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S05\\fingerprint.json",
+    "sha256": "23d74c29c872759f1b8bc6ce8c96efaa33544af450f63054c24925f87ee93c63"
+  },
+  "reference_results/e1/S05/metrics_per_run.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S05\\metrics_per_run.csv",
+    "sha256": "7e16cadf9497b4e0749726ee1204112187ec39d8034c0216327fc9341eb1ce09"
+  },
+  "reference_results/e1/S05/metrics_summary.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S05\\metrics_summary.csv",
+    "sha256": "d0e08cc3a9fe68eedcb1e4219565167c7c7a0538f2efdcb5180cfad9bc9d0dff"
+  },
+  "reference_results/e1/S05/recovery.csv": {
+    "source": "E0_分发包_v4.zip:E0_分发包_v4\\e0-paper-faithful\\results\\E1\\S05\\recovery.csv",
+    "sha256": "fe88f107e6b3b546b16bb9c768345b73e95361cf141e0252ca70b02f1072f069"
+  },
+  "scripts/build_deck_final.py": {
+    "source": "E0_E1_代码.zip:E0_E1_代码\\scripts\\build_deck_final.py",
+    "sha256": "15976dab55920612a09dad1cef18361238a047af86324b5087fdb364959a4fdf"
+  },
+  "scripts/plot_e1.py": {
+    "source": "E0_E1_代码.zip:E0_E1_代码\\scripts\\plot_e1.py",
+    "sha256": "f4bd06ab59d91a2aa20f0b88adc207ae62169bf9107c5a8d6a92569cb5b4cbfc"
+  },
+  "scripts/tail_sensitivity.py": {
+    "source": "E0_E1_代码.zip:E0_E1_代码\\scripts\\tail_sensitivity.py",
+    "sha256": "5a2fb1621df585ceeedaec00232faea177f709c1a2ee45813b9a7151f96f0acf"
+  },
+  "reference_results/e2/S06/fingerprint.json": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S06/fingerprint.json",
+    "sha256": "eb064a94ca5d16916f87f2584ec6c8730eb602fb2a785944ce9cb0cb0f2d929a"
+  },
+  "reference_results/e2/S06/metrics_per_run.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S06/metrics_per_run.csv",
+    "sha256": "ca183f873cf3f57f70cda1389cd496d2171ae3ac1868aed8e94de043323bbaf4"
+  },
+  "reference_results/e2/S06/metrics_summary.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S06/metrics_summary.csv",
+    "sha256": "e3afd71fdd3c122aa766ce02e2ef11f1603079264475aad2609eb54aa88bf47c"
+  },
+  "reference_results/e2/S06/recovery.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S06/recovery.csv",
+    "sha256": "23974a12aaaca1b06a5c414b293dda3a7701a58414dc02cef2d5cf77864012ac"
+  },
+  "reference_results/e2/S07/fingerprint.json": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S07/fingerprint.json",
+    "sha256": "c73b5a6cddea0f608bde774fd79addbac793edf1e4e55e6083a3a5fdb035b292"
+  },
+  "reference_results/e2/S07/metrics_per_run.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S07/metrics_per_run.csv",
+    "sha256": "6e894475b131c643f5a51797c306d639de2027f931e028649fc03a04c2de4b1d"
+  },
+  "reference_results/e2/S07/metrics_summary.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S07/metrics_summary.csv",
+    "sha256": "d61b36e7bae59af9ffebc42df57224434cb2e2906f394032b856caf0282ce954"
+  },
+  "reference_results/e2/S07/recovery.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S07/recovery.csv",
+    "sha256": "9ce3824151b4027446e3316a77319c1adbae2dcc531638571619a4ef719b7c6e"
+  },
+  "reference_results/e2/S08/fingerprint.json": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S08/fingerprint.json",
+    "sha256": "02d95b4f3eb0bbc37c45b5b1fb8eeeea2102ad8acf5ecfdb5ae440e0b7d92432"
+  },
+  "reference_results/e2/S08/metrics_per_run.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S08/metrics_per_run.csv",
+    "sha256": "a250f2a19ef10f8f258142183fcc73de6be2a8158bf023578baa85180686d55d"
+  },
+  "reference_results/e2/S08/metrics_summary.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S08/metrics_summary.csv",
+    "sha256": "996e684e4307a120fa9980f2f3d8978d0a02667ae224df9eb0154fc1a681635b"
+  },
+  "reference_results/e2/S08/recovery.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S08/recovery.csv",
+    "sha256": "fbf8d7258c6bb267b459c873abdab60c2c0b7dc82b64d7f7500dabf8e7591210"
+  },
+  "reference_results/e2/S09/fingerprint.json": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S09/fingerprint.json",
+    "sha256": "1e97f2bc96857e3383cb4789b3a383bce4ebc7dc8dd319dc0be85c7a9a2188ed"
+  },
+  "reference_results/e2/S09/metrics_per_run.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S09/metrics_per_run.csv",
+    "sha256": "c281751d4b6e98e6b70cbfb3294d7b110aad5415a6e50c74b345f1b679011602"
+  },
+  "reference_results/e2/S09/metrics_summary.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S09/metrics_summary.csv",
+    "sha256": "02da522f37b51e2c0e5189cb8329f196772cfbb81c7cef612e315f0a1019c80e"
+  },
+  "reference_results/e2/S09/recovery.csv": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/01_Experiment_Results/S09/recovery.csv",
+    "sha256": "95c01247b734060b837718455fd195a4a600a589749c040808c107648c66a337"
+  },
+  "reference_results/e2/figures/two_charts_from_table.png": {
+    "source": "E2_Final_Submission.zip:E2_Final_Submission/03_Figures/two_charts_from_table.png",
+    "sha256": "2b487076de326f110bf1d575ee6519ffdd722ed6c1eaba64166f162376e74e2b"
+  },
+  "experiments/e3/README.md": {
+    "source": "E3-v4.zip:experiments/e3/README.md",
+    "sha256": "0bb8c63f74a10d0d82c9dbb7cc02e191a57e174d6c3252de759cfb68e03b1fc6"
+  },
+  "experiments/e3/__init__.py": {
+    "source": "E3-v4.zip:experiments/e3/__init__.py",
+    "sha256": "d934107e61e837807c1aca84328a2abe67c95eef5a9f34fc9e0b05b397966c2f"
+  },
+  "experiments/e3/check.py": {
+    "source": "E3-v4.zip:experiments/e3/check.py",
+    "sha256": "6ee0402fc1ea7f01851d132a5e79c8280ad58b3b601cb24c8f7fc4109e71fe4c"
+  },
+  "experiments/e3/common.py": {
+    "source": "E3-v4.zip:experiments/e3/common.py",
+    "sha256": "3cd206c882a53c2636328de01af1c6356feb2240cee8ab32e303aaa039acb301"
+  },
+  "experiments/e3/data.py": {
+    "source": "E3-v4.zip:experiments/e3/data.py",
+    "sha256": "90efde7079fd4ae146087bb33015224f286b9d9107569b5f467005889c2fa9bb"
+  },
+  "experiments/e3/package_manifest.json": {
+    "source": "E3-v4.zip:experiments/e3/package_manifest.json",
+    "sha256": "c0da530a08404aab9007f1c9a1b95ce1ca0185ad9be4a03548f4f2be91e5b8ae"
+  },
+  "experiments/e3/plot.py": {
+    "source": "E3-v4.zip:experiments/e3/plot.py",
+    "sha256": "c832db93207d8cf9b4f344aee9f6552bae5caecd1946fe85a0d148fc221d0dba"
+  },
+  "experiments/e3/reference/base_v4.json": {
+    "source": "E3-v4.zip:experiments/e3/reference/base_v4.json",
+    "sha256": "3bf31514fc9962a92a90cdd4084d3862e27bd229da809174ea565e439b0d13c8"
+  },
+  "experiments/e3/reference/expected_summary.csv": {
+    "source": "E3-v4.zip:experiments/e3/reference/expected_summary.csv",
+    "sha256": "85cc699408f25c97fe8f43d9603be7415f5256ff0d9e0fb07ff9301cb47e10db"
+  },
+  "experiments/e3/reference/figures/E3_demand_recovery.png": {
+    "source": "E3-v4.zip:experiments/e3/reference/figures/E3_demand_recovery.png",
+    "sha256": "8eae3be39233d52202573f05698561eed18f2c19ba435ae5436abc518578a8a4"
+  },
+  "experiments/e3/reference/figures/E3_demand_recovery.svg": {
+    "source": "E3-v4.zip:experiments/e3/reference/figures/E3_demand_recovery.svg",
+    "sha256": "757873bf1782b1c0d969d81611939f06cc2567802a78a1bc7b217ec1cc8f4fb3"
+  },
+  "experiments/e3/reference/figures/E3_pricing_outcomes.png": {
+    "source": "E3-v4.zip:experiments/e3/reference/figures/E3_pricing_outcomes.png",
+    "sha256": "d9b52237acc4adc24d3dace05f201452cdc5799a939679951626697d5762acb3"
+  },
+  "experiments/e3/reference/figures/E3_pricing_outcomes.svg": {
+    "source": "E3-v4.zip:experiments/e3/reference/figures/E3_pricing_outcomes.svg",
+    "sha256": "00858a825bebedd5659c20771f223b0b0c3989cefe0bddb14cf1056056885bbc"
+  },
+  "experiments/e3/reference/figures/E3_profit_contributions.png": {
+    "source": "E3-v4.zip:experiments/e3/reference/figures/E3_profit_contributions.png",
+    "sha256": "f8f7dbaf34bce95ca22729d7c30bef3258ac6d5b6c44fcabaca3dd7532b325e0"
+  },
+  "experiments/e3/reference/figures/E3_profit_contributions.svg": {
+    "source": "E3-v4.zip:experiments/e3/reference/figures/E3_profit_contributions.svg",
+    "sha256": "6d4472a3fdf49e8d622f3e4ab7d71f442b6cae4c757f3a386958e7cb5b645ad9"
+  },
+  "experiments/e3/reference/manifest.json": {
+    "source": "E3-v4.zip:experiments/e3/reference/manifest.json",
+    "sha256": "efc4b422ad6a50b1f7cbe204b01058ee7f14397ee90015b4be199166526f4ad3"
+  },
+  "experiments/e3/reference/metrics_per_round.csv": {
+    "source": "E3-v4.zip:experiments/e3/reference/metrics_per_round.csv",
+    "sha256": "e37d5abd86b6b3542cbdc4ad34ca6ba857c26c9bfd8b78a15c1e224059c50454"
+  },
+  "experiments/e3/requirements-tested.txt": {
+    "source": "E3-v4.zip:experiments/e3/requirements-tested.txt",
+    "sha256": "c644744d49c2e177030e31af3782bdcb979d20f468d8019057c255b116dfd88e"
+  },
+  "experiments/e3/run.py": {
+    "source": "E3-v4.zip:experiments/e3/run.py",
+    "sha256": "6919a80eac17fd108d589935ca60bc433be0b78f6108a65b4fc86ad5bfad1b4c"
+  },
+  "experiments/e3/summarize.py": {
+    "source": "E3-v4.zip:experiments/e3/summarize.py",
+    "sha256": "95ab62de3963fadfe81a65e91bab0485d8aa946290740d9710c7871301185804"
+  },
+  "experiments/e3/tests.py": {
+    "source": "E3-v4.zip:experiments/e3/tests.py",
+    "sha256": "da9885841068f5021486af516109aefaf80ad0f4e4e1311c77256c3c600e3f98"
+  },
+  "experiments/e3/validation/README.md": {
+    "source": "E3-v4.zip:experiments/e3/validation/README.md",
+    "sha256": "3ecba441c4d4237fd0e7d69dc7809f25d2e2599212358c1e7624ca999787ef7a"
+  },
+  "experiments/e3/validation/contract_tests.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/contract_tests.log",
+    "sha256": "f714f7492f5d07fae9bb0efdb8808a4ae684ccc44a49ab6f0db2e3c84b7416dc"
+  },
+  "experiments/e3/validation/generator_csv_comparison.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/generator_csv_comparison.json",
+    "sha256": "2d144b966e672d6a3829f3d6f4ad44ef63f1e7e7051f68b7f0271accdcd3d02e"
+  },
+  "experiments/e3/validation/handoff_validation.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/handoff_validation.json",
+    "sha256": "4a0a00e0b7bcac6fbd06fa5a99b9a6c569ce01ed9095988a4a7cc3fb8cd4fc2e"
+  },
+  "experiments/e3/validation/input_check.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/input_check.json",
+    "sha256": "990417846ebe527419fc6136023857743f3c97338b584ab6b0e25b4d823c5938"
+  },
+  "experiments/e3/validation/input_check.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/input_check.log",
+    "sha256": "990417846ebe527419fc6136023857743f3c97338b584ab6b0e25b4d823c5938"
+  },
+  "experiments/e3/validation/pilot.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/pilot.log",
+    "sha256": "2b2960221c79bef7fa212e43471d7e47f342d66aac315bd35bc87c536126a42e"
+  },
+  "experiments/e3/validation/pilot_check.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/pilot_check.json",
+    "sha256": "5a622fdf97c9290c32f0e59715e352f06c3504f64adf08e3079eb09e013e435d"
+  },
+  "experiments/e3/validation/pilot_check.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/pilot_check.log",
+    "sha256": "5a622fdf97c9290c32f0e59715e352f06c3504f64adf08e3079eb09e013e435d"
+  },
+  "experiments/e3/validation/pilot_metrics_per_round.csv": {
+    "source": "E3-v4.zip:experiments/e3/validation/pilot_metrics_per_round.csv",
+    "sha256": "9e59eb42fa478bed8081842ade9b347ab6f3ae23ec0aa0533a1645c5d483d25b"
+  },
+  "experiments/e3/validation/pilot_metrics_summary.csv": {
+    "source": "E3-v4.zip:experiments/e3/validation/pilot_metrics_summary.csv",
+    "sha256": "ec13c4d445f3e5524122bf93efa9d805b7125d7567673b06d7a8abfca809642e"
+  },
+  "experiments/e3/validation/pilot_output_validation.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/pilot_output_validation.json",
+    "sha256": "cdab9ee6610a7ed1ee8eace44e03b7c5b2fc7e8724099676ec54461c9eddb967"
+  },
+  "experiments/e3/validation/pilot_run_manifest.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/pilot_run_manifest.json",
+    "sha256": "5141e0f9588b78ddbe46c20e37c226ccf851e332f52e1e15ebfddbe254535f34"
+  },
+  "experiments/e3/validation/prediction_export_check.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/prediction_export_check.json",
+    "sha256": "7cbd49f395392c8a4c3429d18f50ade2053c76155e56fbb16101ad360c4d43fa"
+  },
+  "experiments/e3/validation/reference_check.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/reference_check.json",
+    "sha256": "ddfb5663c7f8a0467c58c3c08ac8384566368b0886b1c65fe3912699e2fb581c"
+  },
+  "experiments/e3/validation/reference_check.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/reference_check.log",
+    "sha256": "ddfb5663c7f8a0467c58c3c08ac8384566368b0886b1c65fe3912699e2fb581c"
+  },
+  "experiments/e3/validation/reference_statistics_check.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/reference_statistics_check.json",
+    "sha256": "97a78def2d3c8ad0647bd3868c6884f7e3641f11ba856f28d65b19d22d8e2b01"
+  },
+  "experiments/e3/validation/resume.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/resume.log",
+    "sha256": "ab4ef61dbc8d4d5fe7a046912a6c62838fa59149ac34ea7dd34b806a993fdcf5"
+  },
+  "experiments/e3/validation/resume_check.json": {
+    "source": "E3-v4.zip:experiments/e3/validation/resume_check.json",
+    "sha256": "6c08eb795113414a1286ea47de65f62658226766b7569740de281837977eafd0"
+  },
+  "experiments/e3/validation/validate_censoring_aware.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/validate_censoring_aware.log",
+    "sha256": "ea3e518684bf437fd7bc893b28092fcf8233d42d9852273c157d2d2ab5253c91"
+  },
+  "experiments/e3/validation/validate_naive.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/validate_naive.log",
+    "sha256": "ea3e518684bf437fd7bc893b28092fcf8233d42d9852273c157d2d2ab5253c91"
+  },
+  "experiments/e3/validation/validate_oracle.log": {
+    "source": "E3-v4.zip:experiments/e3/validation/validate_oracle.log",
+    "sha256": "ea3e518684bf437fd7bc893b28092fcf8233d42d9852273c157d2d2ab5253c91"
+  },
+  "experiments/e41/README.md": {
+    "source": "E41-v4.zip:experiments/e41/README.md",
+    "sha256": "08d648e8e2273086aad40dbd534e58c42bf3160447225cdff4b0cc606c0712c4"
+  },
+  "experiments/e41/__init__.py": {
+    "source": "E41-v4.zip:experiments/e41/__init__.py",
+    "sha256": "080c01d22a3fe5e47bc46da20a461adfef6d00f71f4b01398ab55f92b45af112"
+  },
+  "experiments/e41/adapter.py": {
+    "source": "E41-v4.zip:experiments/e41/adapter.py",
+    "sha256": "045e44513a657571e03f8d6b89942161ba30c4065555023fb56187b5bf74e336"
+  },
+  "experiments/e41/check.py": {
+    "source": "E41-v4.zip:experiments/e41/check.py",
+    "sha256": "a069d098147720c92d3235c49a9f9bfa4d95cf186cd88587c1dbf80f52f7ad9b"
+  },
+  "experiments/e41/common.py": {
+    "source": "E41-v4.zip:experiments/e41/common.py",
+    "sha256": "add660190d37ea0bbda9851fc5cf0b50c57739012d5b8133c89a1228cbd606db"
+  },
+  "experiments/e41/data.py": {
+    "source": "E41-v4.zip:experiments/e41/data.py",
+    "sha256": "e4a1054cd81d3c4bb748e2f97451f218f35c3a7d39611e83c0dd68af19864a41"
+  },
+  "experiments/e41/demand.py": {
+    "source": "E41-v4.zip:experiments/e41/demand.py",
+    "sha256": "5f427635377d812ad149902d98e2903065511e789028d616990adaaa201c9616"
+  },
+  "experiments/e41/package_manifest.json": {
+    "source": "E41-v4.zip:experiments/e41/package_manifest.json",
+    "sha256": "a8fc17de4b5abf2f67b8fe10cb22bd5a13bcb83094d20e9b6617bbc1867289ef"
+  },
+  "experiments/e41/plot.py": {
+    "source": "E41-v4.zip:experiments/e41/plot.py",
+    "sha256": "83358380f2e4f9db8de680cfe9997077ecfdf744bab01b4ed36d1d2c141afa22"
+  },
+  "experiments/e41/reference/base_v4.json": {
+    "source": "E41-v4.zip:experiments/e41/reference/base_v4.json",
+    "sha256": "147f4372f47907a22955c59cae4e4b549a751bcf49a4506eb186361ecd7fde8c"
+  },
+  "experiments/e41/reference/cp_fit_diagnostics.csv": {
+    "source": "E41-v4.zip:experiments/e41/reference/cp_fit_diagnostics.csv",
+    "sha256": "43781eb20c67494479f750cdd14ffe1a6e0000da02bb61975e56f7e6616c50f6"
+  },
+  "experiments/e41/reference/expected_paired_differences.csv": {
+    "source": "E41-v4.zip:experiments/e41/reference/expected_paired_differences.csv",
+    "sha256": "c2ccf3f9e9b1a2baa2baeb4dbcb3cfa7f594ef075b4627da7be4e0b5392ea823"
+  },
+  "experiments/e41/reference/expected_summary.csv": {
+    "source": "E41-v4.zip:experiments/e41/reference/expected_summary.csv",
+    "sha256": "67d4bee10dc92f2d55756550cd1b2b6e76ce3e0b371f9294a96c8ba7a2bcae0f"
+  },
+  "experiments/e41/reference/figures/E41_demand_mae.png": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_demand_mae.png",
+    "sha256": "8e9c0bae3d39f6086271fd8f6ac00bf76f4b5b3fcae6c0896a3e13640b9bac67"
+  },
+  "experiments/e41/reference/figures/E41_demand_mae.svg": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_demand_mae.svg",
+    "sha256": "c9561c6ee27ec91d7084635b0c29692bcfdc4eeb2b61c3c0b00b0e1f924651b0"
+  },
+  "experiments/e41/reference/figures/E41_oof_recovery_fit_seconds.png": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_oof_recovery_fit_seconds.png",
+    "sha256": "7419fc20a4608b08b5679febeabd219fe878c51761ed3663a68bebfaf7c4460c"
+  },
+  "experiments/e41/reference/figures/E41_oof_recovery_fit_seconds.svg": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_oof_recovery_fit_seconds.svg",
+    "sha256": "be9fa70579ea62b0c8ed5d886a246a02dad540c93c593e76e3b75e73d6ccd20e"
+  },
+  "experiments/e41/reference/figures/E41_price_mae.png": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_price_mae.png",
+    "sha256": "9c927e41f9db25205ebe65fee271d0bbe6a2c60aac712f9ee0eb0071b2c36c62"
+  },
+  "experiments/e41/reference/figures/E41_price_mae.svg": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_price_mae.svg",
+    "sha256": "6ca5048692c2b215930bcb3d89178aa141c1d19bb2a3ec5266a731e6e68b02b5"
+  },
+  "experiments/e41/reference/figures/E41_profit_ratio.png": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_profit_ratio.png",
+    "sha256": "eed00916a2da114f48b9883bff4e153b29e402e0b953d0b0ca73ebdc554551ab"
+  },
+  "experiments/e41/reference/figures/E41_profit_ratio.svg": {
+    "source": "E41-v4.zip:experiments/e41/reference/figures/E41_profit_ratio.svg",
+    "sha256": "d2395efed66ee5db717e45888217f8af7b02a61ea434c8bb0f5c1c8aae6fe7ca"
+  },
+  "experiments/e41/reference/last_run_code.json": {
+    "source": "E41-v4.zip:experiments/e41/reference/last_run_code.json",
+    "sha256": "13d7913870c07aa3af725a188be6a171f2cdc40e57eac1e73b83a1f3f76fe3bd"
+  },
+  "experiments/e41/reference/manifest.json": {
+    "source": "E41-v4.zip:experiments/e41/reference/manifest.json",
+    "sha256": "09166d5454dbb7066f8338d5dd7335b31900ef2e5c4dd32158dcf601b5d19d73"
+  },
+  "experiments/e41/reference/metrics_per_round.csv": {
+    "source": "E41-v4.zip:experiments/e41/reference/metrics_per_round.csv",
+    "sha256": "f40743c7b0573c7f2371dee892d08fbd56ec879fbaed2e7554192dc2029884a0"
+  },
+  "experiments/e41/requirements-tested.txt": {
+    "source": "E41-v4.zip:experiments/e41/requirements-tested.txt",
+    "sha256": "c644744d49c2e177030e31af3782bdcb979d20f468d8019057c255b116dfd88e"
+  },
+  "experiments/e41/run.py": {
+    "source": "E41-v4.zip:experiments/e41/run.py",
+    "sha256": "983f0d6aba8edbf690bf40e6b7474f5ef63fdb126352c119e68bafc8adac0a23"
+  },
+  "experiments/e41/summarize.py": {
+    "source": "E41-v4.zip:experiments/e41/summarize.py",
+    "sha256": "6a0053699793f4a1b79822c2771abade8fe8ee58ad133f70d8044d2f32bffc64"
+  },
+  "experiments/e41/tests.py": {
+    "source": "E41-v4.zip:experiments/e41/tests.py",
+    "sha256": "afb2f17935b89fcf6504bbc1593a1360eacc73406b5930aaacf2037e746a026a"
+  },
+  "experiments/e41/validation/README.md": {
+    "source": "E41-v4.zip:experiments/e41/validation/README.md",
+    "sha256": "ed5b32f78cf96511436d5f19f7e62b4556fa1ca55e1dc3a95e033c1343ccac0b"
+  },
+  "experiments/e41/validation/combined_modules_tests.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/combined_modules_tests.log",
+    "sha256": "aad41a07e72b00e423c5561d2a203b0ec4c1dfa8878aabee5cd96b99478544e4"
+  },
+  "experiments/e41/validation/contract_tests.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/contract_tests.log",
+    "sha256": "23f54fc364b02df4f945bb023dc6d8523b5b59bd85db52ef18f59d622125af67"
+  },
+  "experiments/e41/validation/generator_csv_comparison.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/generator_csv_comparison.json",
+    "sha256": "a561f59b941083654a8a5df7d9a67dae292e53a476d1e303ace79227333d44ac"
+  },
+  "experiments/e41/validation/generator_input_check.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/generator_input_check.json",
+    "sha256": "8cad310bf13882a0f2cc5869851cd63949dbf8bd46b4f8b862f7f53a237db8e9"
+  },
+  "experiments/e41/validation/handoff_validation.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/handoff_validation.json",
+    "sha256": "b58a76393751a1c8ebc2074c4dc3b12c0cb14c28c3a7c8748f2c3003e1c5c977"
+  },
+  "experiments/e41/validation/input_check.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/input_check.json",
+    "sha256": "783e09bd2c4976b1dd795d7abdc043d3e3ad730ef86cd523e35e480565ff0258"
+  },
+  "experiments/e41/validation/input_check.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/input_check.log",
+    "sha256": "783e09bd2c4976b1dd795d7abdc043d3e3ad730ef86cd523e35e480565ff0258"
+  },
+  "experiments/e41/validation/pilot.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot.log",
+    "sha256": "b4a5e93a703806410dabab8f2905df2dac2aa629e90cab6d7481fa8588a994b2"
+  },
+  "experiments/e41/validation/pilot_check.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot_check.json",
+    "sha256": "5333c37595e09a1cd7010a829164de4557cbc2e13cd7fd2c15656879914f7794"
+  },
+  "experiments/e41/validation/pilot_check.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot_check.log",
+    "sha256": "5333c37595e09a1cd7010a829164de4557cbc2e13cd7fd2c15656879914f7794"
+  },
+  "experiments/e41/validation/pilot_cp_fit_diagnostics.csv": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot_cp_fit_diagnostics.csv",
+    "sha256": "ab19024634292c6592b373bd053d8674e91cd31b0f80870cb96bc3ad3f1a5a2f"
+  },
+  "experiments/e41/validation/pilot_metrics_per_round.csv": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot_metrics_per_round.csv",
+    "sha256": "7ed8f4816f95f8465d8e10c904898d8e3244bb34a7e517a3791a76ea234d7fcd"
+  },
+  "experiments/e41/validation/pilot_metrics_summary.csv": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot_metrics_summary.csv",
+    "sha256": "ad6fcae1f6459c0d415ffa63631b332814ad420e43daf1cb3c6fef6325028288"
+  },
+  "experiments/e41/validation/pilot_output_validation.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot_output_validation.json",
+    "sha256": "d6b7fe2da55aefdf7892ead31749320c8fe38a1d40139c1faa25d265a202115b"
+  },
+  "experiments/e41/validation/pilot_run_manifest.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/pilot_run_manifest.json",
+    "sha256": "8bcadb6372c58da9c81490f1f2eb9754e4c9158de112e21835d442a19c71b60a"
+  },
+  "experiments/e41/validation/prediction_export_check.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/prediction_export_check.json",
+    "sha256": "cfce4e2dfc2de5989141a4ca44cb33f631d7c39f19e86a63ff6a6939c3f28d20"
+  },
+  "experiments/e41/validation/quote_and_cp_regression.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/quote_and_cp_regression.json",
+    "sha256": "8b76172b00e7482c931477430afeb248d0e7c5f5f29b61f96fb08e14264003df"
+  },
+  "experiments/e41/validation/reference_statistics_check.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/reference_statistics_check.json",
+    "sha256": "748bd958248804e8e81d98720645c4b229dc923fc2bc31262608ea453489bbdd"
+  },
+  "experiments/e41/validation/resume.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/resume.log",
+    "sha256": "7feb7dbb45c33c083d911fe8b7c49c9a9ce339670c261b35e9e68dbd46bf8a19"
+  },
+  "experiments/e41/validation/resume_check.json": {
+    "source": "E41-v4.zip:experiments/e41/validation/resume_check.json",
+    "sha256": "1a8123ddc0096b012aada37156143230d6e560097edb0b6fbe508adab2d7e966"
+  },
+  "experiments/e41/validation/validate_censored_poisson.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/validate_censored_poisson.log",
+    "sha256": "ce60a4fc7cada9fa8c35fb98eaf13d26eda06ca4022345629251438257c71904"
+  },
+  "experiments/e41/validation/validate_censoring_aware.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/validate_censoring_aware.log",
+    "sha256": "ce60a4fc7cada9fa8c35fb98eaf13d26eda06ca4022345629251438257c71904"
+  },
+  "experiments/e41/validation/validate_naive.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/validate_naive.log",
+    "sha256": "ce60a4fc7cada9fa8c35fb98eaf13d26eda06ca4022345629251438257c71904"
+  },
+  "experiments/e41/validation/validate_oracle.log": {
+    "source": "E41-v4.zip:experiments/e41/validation/validate_oracle.log",
+    "sha256": "ce60a4fc7cada9fa8c35fb98eaf13d26eda06ca4022345629251438257c71904"
+  },
+  "reference_results/e42/metrics_per_run.csv": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/E4.2_NB_DGEY_100R/metrics_per_run.csv",
+    "sha256": "607a38583a9741dda0027de45c8fee73cc6d8912190a6aa978297fc812112ed2"
+  },
+  "reference_results/e42/metrics_summary.csv": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/E4.2_NB_DGEY_100R/metrics_summary.csv",
+    "sha256": "2621eca0fdcccc7b408bfd17e459beb941256609888f2bacc85bb4579eb27dbc"
+  },
+  "reference_results/e42/paired_tests_NB_RSF_vs_CP.csv": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/E4.2_NB_DGEY_100R/paired_tests_NB_RSF_vs_CP.csv",
+    "sha256": "9322f4084651269355ef7bce02af5477e6429a83232db22efc153d0472c38f0a"
+  },
+  "reference_results/e42/run_manifest.json": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/E4.2_NB_DGEY_100R/run_manifest.json",
+    "sha256": "b67d2ff6d8dcecf13848b6f6083d80b04c8f97be0393b405d56f494d2121229e"
+  },
+  "experiments/e42/config/baseline.yaml": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/config/baseline.yaml",
+    "sha256": "f3a69493fab6fc7c2130fd661afd180f46a357654dfd29dae023992b8380d10e"
+  },
+  "experiments/e42/config/fit_seeds.json": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/config/fit_seeds.json",
+    "sha256": "3851f4f41280c32f894242dff40f6f41921ded0c1b935b8840fcfedb0eac297f"
+  },
+  "experiments/e42/data_loader.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/data_loader.py",
+    "sha256": "3b3564461555e9c5496479e582b8f211b06cf86c769a2ea3948428b36addf075"
+  },
+  "experiments/e42/Task5_E42_100rounds.ipynb": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/notebook/Task5 E42 100rounds.ipynb (moved to project root; outputs cleared; cells unchanged)",
+    "sha256": "129d0918d1102381640f0eaf235fe9cd4ee16c95163fdce5b4049691c0a82f28"
+  },
+  "experiments/e42/pricing_sim/__init__.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/__init__.py",
+    "sha256": "fe0805177225b3ba541aad7afcdb7092d0439cc7a81785fb8610f70b35fa6dc8"
+  },
+  "experiments/e42/pricing_sim/data_release.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/data_release.py",
+    "sha256": "318aba7bd399500651dd219bc83950d71e29421527bc8e679f963df7f2c82e67"
+  },
+  "experiments/e42/pricing_sim/data_store.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/data_store.py",
+    "sha256": "1f07b1c6e9ec33f0b95dc3113892b9be1c5ce5b506bf96d65d5743a5780130fc"
+  },
+  "experiments/e42/pricing_sim/evaluation.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/evaluation.py",
+    "sha256": "5c8ea7bc5bfd085f491055adcd9f531d00b8363503a84855343af3dd024a0b5d"
+  },
+  "experiments/e42/pricing_sim/experiment_data.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/experiment_data.py",
+    "sha256": "73336736a89f0753968f795a7c2d527a5408cdbfccc0054807565e5b9cc00056"
+  },
+  "experiments/e42/pricing_sim/experiment_evaluation.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/experiment_evaluation.py",
+    "sha256": "93e41b103d8f3a2fa36463c43a5dcf1f588ff3c96d7992fc62067dbfb038e20b"
+  },
+  "experiments/e42/pricing_sim/learning.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/learning.py",
+    "sha256": "9cbf2a36c75c292858d486731cd9d9e34bddcb79035fd0603e568177db488903"
+  },
+  "experiments/e42/pricing_sim/simulation.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/simulation.py",
+    "sha256": "8ca45a11426aa975a60789b16272fc172aef80547474851e74c68ad569f506b4"
+  },
+  "experiments/e42/pricing_sim/survival.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/pricing_sim/survival.py",
+    "sha256": "1a319787b06638cb412100b37df54b01968e100733ffeabec83fc08033f6469c"
+  },
+  "experiments/e42/requirements.txt": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/requirements.txt",
+    "sha256": "7b7abbae64ffde8b6f9e78c132b45d7ae3819311bdf09ea327649e4e9960502e"
+  },
+  "experiments/e42/train.py": {
+    "source": "Task5 E4.2.zip:新建文件夹 (2)/train.py",
+    "sha256": "276fe1adb4984cfae7388e046f60091bfab048b9239443d072e9724984e17198"
+  }
+}

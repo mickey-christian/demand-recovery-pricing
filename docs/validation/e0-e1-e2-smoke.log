@@ -1,0 +1,56 @@
+round 1/1  C−B = +0.242 pp
+
+metric           performance_ratio  price_mae
+method                                       
+censoring_aware           0.994503   0.031465
+naive                     0.992080   0.044204
+oracle                    1.000000   0.000000
+
+C − B = +0.242 pp  (独立标准误近似 nan)
+论文报告 +3.72 pp
+e0_exit=0
+环境： python=3.13.5  numpy=2.3.5  pandas=2.2.3  scipy=1.17.0  sklearn=1.8.0  yaml=6.0.3
+[!] 以下依赖与 requirements.lock 不一致，跨机器结果可能不同：
+      python: 锁定 3.12.14，当前 3.13.5
+      pandas: 锁定 3.0.1，当前 2.2.3
+      scipy: 锁定 1.18.1，当前 1.17.0
+场景 S01：poisson，目标截断率 Low 10% / High 10%
+配置哈希 e3c56bf747e61ca2   c = 0.1
+  1/1  C-B = -0.15 pp
+
+需求恢复误差（训练集，截断记录）：
+                 recovery_mae  recovery_bias
+method                                      
+censoring_aware        1.1629         1.1629
+
+完成 1 轮，用时 27s -> <local-test>/e1
+method
+censoring_aware     97.969%
+naive               98.120%
+oracle             100.000%
+
+C − B = -0.151 pp
+e1_exit=0
+环境： python=3.13.5  numpy=2.3.5  pandas=2.2.3  scipy=1.17.0  sklearn=1.8.0  yaml=6.0.3
+[!] 以下依赖与 requirements.lock 不一致，跨机器结果可能不同：
+      python: 锁定 3.12.14，当前 3.13.5
+      pandas: 锁定 3.0.1，当前 2.2.3
+      scipy: 锁定 1.18.1，当前 1.17.0
+场景 S06：poisson，目标截断率 Low 40% / High 60%
+配置哈希 e3c56bf747e61ca2   c = 0.1
+  1/1  C-B = +0.40 pp
+
+需求恢复误差（训练集，截断记录）：
+                 recovery_mae  recovery_bias
+method                                      
+censoring_aware        1.0719         1.0719
+
+完成 1 轮，用时 29s -> <local-test>/e2
+method
+censoring_aware     98.921%
+naive               98.518%
+oracle             100.000%
+
+C − B = +0.402 pp
+e2_exit=0
+DONE

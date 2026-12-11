@@ -1,0 +1,44 @@
+[
+  {
+    "path": "investigation/c_sweep.py",
+    "original_sha256": "f6677592ba2e00881b09dbd7305f820a3e586c8763095254103f5bcdd566413a",
+    "release_sha256": "141aeeb651b4fc8f8ba7df8cf11d04443ae116ae611ab378b0b2f7a6cd5df539",
+    "reason": "Replace machine-specific paths with paths relative to the repository root; no model or numerical changes."
+  },
+  {
+    "path": "investigation/ideal_naive.py",
+    "original_sha256": "586a609efc32c5ed1cfd976bef29ce0a2cee87f7d3981a32cd6ae9b798f4038b",
+    "release_sha256": "ec77a3797467728f53c1a33890422fd793e9b9d8ba49475e06e35155556fd789",
+    "reason": "Replace machine-specific paths with paths relative to the repository root; no model or numerical changes."
+  },
+  {
+    "path": "investigation/naive_boundary.py",
+    "original_sha256": "959c45e97b6f38fdf9a10c7322f9a3e8a83c5eeac2e8d334cea7a8adedd65e0d",
+    "release_sha256": "a102d761e53badd474d3be96c8fe7132b3304fc28c86913538ab5733207b0798",
+    "reason": "Replace machine-specific paths with paths relative to the repository root; no model or numerical changes."
+  },
+  {
+    "path": "experiments/e3/validation/resume.log",
+    "original_sha256": "ab4ef61dbc8d4d5fe7a046912a6c62838fa59149ac34ea7dd34b806a993fdcf5",
+    "release_sha256": "dad9a6cdf297f65584ebec698c028aba48aaa0992aa85191a41c211cc87b3e50",
+    "reason": "Redact the historical operator's local absolute path; original package manifest remains an archival record."
+  },
+  {
+    "path": "experiments/e3/validation/pilot.log",
+    "original_sha256": "2b2960221c79bef7fa212e43471d7e47f342d66aac315bd35bc87c536126a42e",
+    "release_sha256": "4c8b659075cc01acde8bec6d623f0674f02cd16bca6f39193712bdb700979bd7",
+    "reason": "Redact the historical operator's local absolute path; original package manifest remains an archival record."
+  },
+  {
+    "path": "experiments/e41/validation/resume.log",
+    "original_sha256": "7feb7dbb45c33c083d911fe8b7c49c9a9ce339670c261b35e9e68dbd46bf8a19",
+    "release_sha256": "c7060959175423bae078d815c7be7abd671ea787a05dcae8b72c493c5eeeb009",
+    "reason": "Redact the historical operator's local absolute path; original package manifest remains an archival record."
+  },
+  {
+    "path": "experiments/e41/validation/pilot.log",
+    "original_sha256": "b4a5e93a703806410dabab8f2905df2dac2aa629e90cab6d7481fa8588a994b2",
+    "release_sha256": "dc4fc31760ff9b24f5cc381d213c0f65e4883265957051cebe35a701913d7f6c",
+    "reason": "Redact the historical operator's local absolute path; original package manifest remains an archival record."
+  }
+]

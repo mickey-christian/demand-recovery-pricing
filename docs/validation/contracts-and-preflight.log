@@ -1,0 +1,99 @@
+OK
+integrity_exit=0
+...............                                                          [100%]
+15 passed in 3.21s
+pytest_exit=0
+test_all_nine_scenarios_are_required (experiments.e3.tests.E3ContractTests.test_all_nine_scenarios_are_required) ... ok
+test_ci_uses_repeat_level_t_uncertainty (experiments.e3.tests.E3ContractTests.test_ci_uses_repeat_level_t_uncertainty) ... ok
+test_corrupt_and_foreign_checkpoints_are_rejected (experiments.e3.tests.E3ContractTests.test_corrupt_and_foreign_checkpoints_are_rejected) ... ok
+test_duplicate_or_missing_group_cannot_pass (experiments.e3.tests.E3ContractTests.test_duplicate_or_missing_group_cannot_pass) ... ok
+test_one_round_does_not_fabricate_a_confidence_interval (experiments.e3.tests.E3ContractTests.test_one_round_does_not_fabricate_a_confidence_interval) ... ok
+test_profit_ratio_is_ratio_of_means (experiments.e3.tests.E3ContractTests.test_profit_ratio_is_ratio_of_means) ... ok
+test_recovery_is_not_unweighted_group_average (experiments.e3.tests.E3ContractTests.test_recovery_is_not_unweighted_group_average) ... ok
+test_adapter_uses_private_names_and_keeps_original_code (experiments.e41.tests.E41Contracts.test_adapter_uses_private_names_and_keeps_original_code) ... ok
+test_corrupt_and_foreign_checkpoint_rejected (experiments.e41.tests.E41Contracts.test_corrupt_and_foreign_checkpoint_rejected) ... ok
+test_estimator_is_the_last_run_class (experiments.e41.tests.E41Contracts.test_estimator_is_the_last_run_class) ... FAIL
+test_final_run_normal_ci_is_preserved (experiments.e41.tests.E41Contracts.test_final_run_normal_ci_is_preserved) ... ok
+test_missing_scenario_and_duplicate_rows_rejected (experiments.e41.tests.E41Contracts.test_missing_scenario_and_duplicate_rows_rejected) ... ok
+test_other_market_cannot_enter (experiments.e41.tests.E41Contracts.test_other_market_cannot_enter) ... ok
+test_ratio_of_means_and_paired_denominator (experiments.e41.tests.E41Contracts.test_ratio_of_means_and_paired_denominator) ... ok
+test_shifted_poisson_survival (experiments.e41.tests.E41Contracts.test_shifted_poisson_survival) ... ok
+
+======================================================================
+FAIL: test_estimator_is_the_last_run_class (experiments.e41.tests.E41Contracts.test_estimator_is_the_last_run_class)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<local-test>/experiments/e41/tests.py", line 64, in test_estimator_is_the_last_run_class
+    self.assertEqual(actual,expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: '3340eba888bbcf80c14447a067a6dca490e9c63454dc6f12305487c357d4e7fe' != 'caefc606e8a8ef1ef6cea5a5be9c7af67902eaad048bea2d098f995ed3227d4b'
+- 3340eba888bbcf80c14447a067a6dca490e9c63454dc6f12305487c357d4e7fe
++ caefc606e8a8ef1ef6cea5a5be9c7af67902eaad048bea2d098f995ed3227d4b
+
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.558s
+
+FAILED (failures=1)
+unittest_exit=1
+{
+  "base_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "shared_files_match": true,
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "input_checks": {
+    "data": {
+      "source": "generator",
+      "master_seed": 20261127,
+      "generator_sha256": "f20cb9e57d173c831a9dce5a8440150d7c4bc5e74a2044addbb70c112b93fce7",
+      "dataset_signature": "fb28993fd9def61f69bf27eda8ed80b2193e97b3257721ef5dd680a846b5f79d"
+    },
+    "scenario_count": 9,
+    "rounds": 1,
+    "training_fields": 7,
+    "train_rows": 2000,
+    "test_rows": 2000,
+    "groups_each": 1000
+  }
+}
+e3_exit=0
+{
+  "base_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "shared_files_match": true,
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "input_checks": {
+    "scenario_count": 5,
+    "rounds": 1,
+    "train_rows": 2000,
+    "test_rows": 2000,
+    "training_fields": 7,
+    "groups_each": 1000,
+    "data": {
+      "source": "generator",
+      "master_seed": 20261127,
+      "generator_sha256": "f20cb9e57d173c831a9dce5a8440150d7c4bc5e74a2044addbb70c112b93fce7",
+      "dataset_signature": "fb28993fd9def61f69bf27eda8ed80b2193e97b3257721ef5dd680a846b5f79d"
+    }
+  }
+}
+e41_exit=0
+DONE
