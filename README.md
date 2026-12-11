@@ -1,16 +1,17 @@
 # When Does Demand Recovery Improve Pricing with Censored Sales?
 
-*A Replication and Extension of Offline Feature-Based Pricing Under Censored Demand: A Causal Inference Approach*
+A Replication and Extension of *Offline Feature-Based Pricing Under Censored Demand: A Causal Inference Approach*
 
 **[Final Report (PDF)](docs/final_report.pdf)**
 
+
 ## Authors
 
-Jianyu Kong<sup>*,†</sup>, Yutong Hou<sup>*</sup>, Qiuyi Peng<sup>*</sup>, Zhihong Wang<sup>*</sup>, Ruotong Xu<sup>*</sup>, Pengfei Zhan<sup>*</sup>, Aiyang Zhou<sup>*</sup>
+Jianyu Kong<sup>&#42;,†</sup>, Yutong Hou<sup>&#42;</sup>, Qiuyi Peng<sup>&#42;</sup>, Zhihong Wang<sup>&#42;</sup>, Ruotong Xu<sup>&#42;</sup>, Pengfei Zhan<sup>&#42;</sup>, Aiyang Zhou<sup>&#42;</sup>
 
 *School of Data Science, The Chinese University of Hong Kong, Shenzhen*
 
-<sup>*</sup> All authors contributed equally to this work. The team leader is listed first, followed by the remaining authors in alphabetical order by surname.
+<sup>&#42;</sup> All authors contributed equally to this work. The team leader is listed first, followed by the remaining authors in alphabetical order by surname.
 
 <sup>†</sup> Corresponding author: [jianyukong@link.cuhk.edu.cn](mailto:jianyukong@link.cuhk.edu.cn).
 
