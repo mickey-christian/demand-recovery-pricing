@@ -1,0 +1,8 @@
+E4.1: five Poisson scenarios, rounds 1..5, data_source=csv
+ROUND 001: all five present (0 newly trained)
+ROUND 002: all five present (0 newly trained)
+ROUND 003: all five present (0 newly trained)
+ROUND 004: all five present (0 newly trained)
+ROUND 005: all five present (0 newly trained)
+E4.1 figures written to <historical-run>/pilot/figures
+COMPLETE: 25 cells, 300 metric rows. <historical-run>/pilot

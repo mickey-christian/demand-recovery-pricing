@@ -1,0 +1,29 @@
+{
+  "base_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "shared_files_match": true,
+  "runtime": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.2.2",
+    "PyYAML": "6.0.1",
+    "matplotlib": "3.8.0",
+    "joblib": "1.2.0",
+    "threadpoolctl": "2.2.0"
+  },
+  "input_checks": {
+    "scenario_count": 5,
+    "rounds": 1,
+    "train_rows": 2000,
+    "test_rows": 2000,
+    "training_fields": 7,
+    "groups_each": 1000,
+    "data": {
+      "source": "generator",
+      "master_seed": 20261127,
+      "generator_sha256": "f20cb9e57d173c831a9dce5a8440150d7c4bc5e74a2044addbb70c112b93fce7",
+      "dataset_signature": "fb28993fd9def61f69bf27eda8ed80b2193e97b3257721ef5dd680a846b5f79d"
+    }
+  }
+}

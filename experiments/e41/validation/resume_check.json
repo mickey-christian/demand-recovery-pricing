@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "unchanged_checkpoints": 25,
+  "newly_trained_cells": 0,
+  "checkpoint_hashes_and_mtimes_unchanged": true,
+  "metric_bytes_unchanged": true
+}

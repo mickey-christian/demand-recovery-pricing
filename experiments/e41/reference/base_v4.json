@@ -1,0 +1,39 @@
+{
+  "name": "Original E0 v4 distribution",
+  "zip_filename": "E0_分发包_v4(1).zip",
+  "zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "integrity_digest": "21514bedf36c1db8b6be30423602c79f4b2e485082a8aa4253b772283715fbf8",
+  "shared_files": {
+    "pricing_sim/__init__.py": "f8a63c3840f6cf80bc48c521b363d651fa1d82fc362f2316369bd33ee2a776c3",
+    "pricing_sim/api.py": "8c508f112caf866739aae3b829a0b7ef0124de0757c3682a2b4720a99d09f70a",
+    "pricing_sim/data_store.py": "1f07b1c6e9ec33f0b95dc3113892b9be1c5ce5b506bf96d65d5743a5780130fc",
+    "pricing_sim/diagnostics.py": "295ad7a9fd0d1be556a130e43eec6cfbafe585f3575f1c0523ec9b9b67559300",
+    "pricing_sim/evaluation.py": "d80d179401d11f2a6511c2608c874e64cfdbad168f055fa9cf90b6212b368b00",
+    "pricing_sim/integrity.py": "a2a3b135bd7474f8e403247d2a8e21cce4401bd436407a85897b103987872ba6",
+    "pricing_sim/learning.py": "893329df3b49c59a2432d35400a2978e334701660b8f956292ee14db0d7c0ca9",
+    "pricing_sim/pipeline.py": "4133739890a83c03239e4cc70bae5002557b8a7226b43cdc24b4e58c7efbe035",
+    "pricing_sim/scenarios.py": "f20cb9e57d173c831a9dce5a8440150d7c4bc5e74a2044addbb70c112b93fce7",
+    "pricing_sim/simulation.py": "2b7082b2c1c83d69146291fedb4f4e82bca5747e6741ccbc66a7be100f1dea90",
+    "pricing_sim/survival.py": "7d23b4f8476d19ef1dddbb4fbd49c0db1f84aa832099898c14860c455d845e2d",
+    "pricing_sim/methods/__init__.py": "729bb29ac5dcada2f0f7c282368e6249a197f41f8a83035182fae3b120c8e473",
+    "pricing_sim/methods/censored_poisson.py": "feb9d78deed63c1926834e3c3f79ea19a13e021f9ae43eb703fc8fe47a52831e",
+    "data_loader.py": "54a9c327ffbc5fbf1818472f84970c8b30fcc0cdd2c2ab700fb1a6438c656bb7",
+    "run_scenario.py": "fe48d2ae33fd3294342ff22ffb76d32eda5e0a70a63afbcd8b6c198b606a52f5",
+    "config/paper.yaml": "e30291ff21059f2e8c4646168dea82003983981b853556b39e9d9fc60dc419c1",
+    "requirements.lock": "04019aed11a49b3a6431164e5372ff59f41f3faa4d2627386342be4f15382fd3",
+    "scripts/recovery_oof.py": "bcd0a184d6cb7d6024fdd2819e9646783a545c8fe1093bc213500315c53821dc"
+  },
+  "tested_runtime": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.2.2",
+    "PyYAML": "6.0.1",
+    "matplotlib": "3.8.0",
+    "joblib": "1.2.0",
+    "threadpoolctl": "2.2.0"
+  },
+  "original_requirements_lock": "# 本项目的测试环境。跨机器跑之前请对齐这些版本，否则数值可能有最后一位差异。\n# 生成时间：2026-11-28\npython==3.12.14\nnumpy==2.3.5\npandas==3.0.1\nscipy==1.18.1\nscikit-learn==1.9.1\nPyYAML==6.0.4\n",
+  "scope": "E4.1-only overlay. Shared E0 source, configuration, generator and evaluators are unchanged."
+}

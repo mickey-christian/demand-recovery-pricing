@@ -1,0 +1,72 @@
+{
+  "experiment": "E4.1",
+  "scenarios": [
+    "S01",
+    "S03",
+    "S05",
+    "S07",
+    "S09"
+  ],
+  "rounds_per_scenario": 100,
+  "dataset_version": "v4-20261127",
+  "dataset_sha256": "73942521c61b63b27e0c08c3a09ba1e3d41ed4b0bbd8c80f88cc8ee79e4ca8c0",
+  "config_sha256": "e30291ff21059f2e8c4646168dea82003983981b853556b39e9d9fc60dc419c1",
+  "runtime": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "sklearn": "1.2.2",
+    "yaml": "6.0.1"
+  },
+  "files": {
+    "metrics_per_round.csv": {
+      "rows": 6000,
+      "source_sha256": "c1eddff6d3693a0735bf985f7d2ebbe9a83369bcaa310615a40b77b3bfc10e64",
+      "sha256": "f40743c7b0573c7f2371dee892d08fbd56ec879fbaed2e7554192dc2029884a0"
+    },
+    "expected_summary.csv": {
+      "rows": 615,
+      "source_sha256": "3e4d9432e1350a269d5158f6b5f2ff521ba78ebf77a9f6a1e16b3db104d7aeb9",
+      "sha256": "67d4bee10dc92f2d55756550cd1b2b6e76ce3e0b371f9294a96c8ba7a2bcae0f"
+    },
+    "expected_paired_differences.csv": {
+      "rows": 270,
+      "source_sha256": "01c206474bbafe9bbfa87b629306ccffb1c0df135f22ba5191e046fc22232a62",
+      "sha256": "c2ccf3f9e9b1a2baa2baeb4dbcb3cfa7f594ef075b4627da7be4e0b5392ea823"
+    },
+    "cp_fit_diagnostics.csv": {
+      "rows": 500,
+      "source_sha256": "a3d9f977afd8e2ff884bcfc65c794b76c2f81826435b03653cff6a887226310f",
+      "sha256": "43781eb20c67494479f750cdd14ffe1a6e0000da02bb61975e56f7e6616c50f6"
+    }
+  },
+  "source": "Final E4 run completed 2026-12-01. Poisson E4.1 subset only.",
+  "cp_likelihood": "complete logpmf(S-1); censored logsf(Y-1), always Poisson",
+  "cp_optimizer": "SLSQP, analytic gradient, maxiter=400",
+  "cp_initial_parameters": [
+    2,
+    0.5,
+    0.5,
+    -2
+  ],
+  "cp_parameter_bounds": [
+    [
+      0.5,
+      20
+    ],
+    [
+      -5,
+      5
+    ],
+    [
+      -5,
+      5
+    ],
+    [
+      -20,
+      -0.05
+    ]
+  ],
+  "usage": "Regression references only; the training entry never reads these output tables."
+}

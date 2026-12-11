@@ -1,0 +1,10 @@
+# Optional environment used for archived E3 reproduction and this integration check.
+# Python 3.11.7; do not replace the root requirements.lock.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+scikit-learn==1.2.2
+PyYAML==6.0.1
+matplotlib==3.8.0
+joblib==1.2.0
+threadpoolctl==2.2.0

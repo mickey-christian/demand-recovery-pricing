@@ -1,0 +1,13 @@
+test_adapter_uses_private_names_and_keeps_original_code (experiments.e41.tests.E41Contracts.test_adapter_uses_private_names_and_keeps_original_code) ... ok
+test_corrupt_and_foreign_checkpoint_rejected (experiments.e41.tests.E41Contracts.test_corrupt_and_foreign_checkpoint_rejected) ... ok
+test_estimator_is_the_last_run_class (experiments.e41.tests.E41Contracts.test_estimator_is_the_last_run_class) ... ok
+test_final_run_normal_ci_is_preserved (experiments.e41.tests.E41Contracts.test_final_run_normal_ci_is_preserved) ... ok
+test_missing_scenario_and_duplicate_rows_rejected (experiments.e41.tests.E41Contracts.test_missing_scenario_and_duplicate_rows_rejected) ... ok
+test_other_market_cannot_enter (experiments.e41.tests.E41Contracts.test_other_market_cannot_enter) ... ok
+test_ratio_of_means_and_paired_denominator (experiments.e41.tests.E41Contracts.test_ratio_of_means_and_paired_denominator) ... ok
+test_shifted_poisson_survival (experiments.e41.tests.E41Contracts.test_shifted_poisson_survival) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.143s
+
+OK

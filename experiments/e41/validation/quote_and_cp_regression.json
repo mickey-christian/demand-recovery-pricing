@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "cells": 25,
+  "quotes_compared": 200000,
+  "cp_fits_compared": 100,
+  "maximum_quote_difference": 0.0,
+  "maximum_cp_coefficient_difference": 0.0,
+  "source": "final E4.1 saved checkpoints"
+}

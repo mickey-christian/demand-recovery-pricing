@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "experiment": "E4.1",
+  "scenario_count": 5,
+  "rounds_per_scenario": 5,
+  "metric_rows": 300,
+  "checkpoints_validated": 25,
+  "cp_fits": 100,
+  "public_evaluator_rechecked": true,
+  "public_forest_constructor_unchanged": true,
+  "scope": "Five Poisson scenarios only"
+}

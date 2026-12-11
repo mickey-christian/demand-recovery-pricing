@@ -1,0 +1,4 @@
+# Install with Python 3.11 in an independent environment.
+-r requirements.txt
+notebook>=7,<8
+ipykernel>=6,<7

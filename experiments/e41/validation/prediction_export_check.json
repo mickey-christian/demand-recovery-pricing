@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "rows_per_method": 50000,
+  "method_count": 4,
+  "scenario_count": 5,
+  "rounds": 5,
+  "original_e0_validator_passed": true
+}

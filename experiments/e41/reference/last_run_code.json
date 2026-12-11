@@ -1,0 +1,7 @@
+{
+  "original_cp_file_sha256": "911353a92a9058a4bfdafd546a96ead890fd2af69909618ab95d10a5d4161a83",
+  "cp_estimator_class_copied_without_changes": true,
+  "original_file": "methods/censored_poisson_dr.py",
+  "shared_hook_replaced_by": "module-local adapter using the unchanged original E0 fit function",
+  "estimator_ast_sha256": "caefc606e8a8ef1ef6cea5a5be9c7af67902eaad048bea2d098f995ed3227d4b"
+}

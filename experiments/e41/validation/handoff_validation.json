@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "scope": "E4.1 only",
+  "only_added_prefix": "experiments/e41/",
+  "base_zip_sha256": "9052c9f7036da206ad6a38a5a4c2cb74227f94829a03f0d06d121922b867b168",
+  "original_files_checked": 507,
+  "public_e0_files_modified": [],
+  "contract_tests": 8,
+  "combined_e3_e41_contract_tests": 15,
+  "actual_training": {
+    "scenarios": 5,
+    "rounds_each": 5,
+    "cells": 25,
+    "metric_rows": 300,
+    "cp_fits": 100
+  },
+  "formal_100_rounds_retrained_for_handoff": false,
+  "archived_100_round_statistics": {
+    "status": "passed",
+    "details": {
+      "metrics_summary": {
+        "rows": 615,
+        "maximum_absolute_differences": {
+          "value": 0.0,
+          "standard_error": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "n_repeats": 0.0
+        }
+      },
+      "paired_differences": {
+        "rows": 270,
+        "maximum_absolute_differences": {
+          "estimate": 0.0,
+          "standard_error": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "paired_t": 0.0,
+          "paired_t_p": 0.0,
+          "n_pairs": 0.0
+        }
+      }
+    }
+  },
+  "pilot_reference_regression": {
+    "rows_compared": 300,
+    "absolute_tolerance": 1e-08,
+    "maximum_absolute_differences": {
+      "profit": 8.881784197001252e-16,
+      "profit_ratio": 4.440892098500626e-16,
+      "regret": 8.881784197001252e-16,
+      "price_mae": 0.0,
+      "price_bias": 0.0,
+      "price_mean": 0.0,
+      "demand_mae": 8.881784197001252e-16,
+      "demand_bias": 8.881784197001252e-16,
+      "demand_mae_available": 8.881784197001252e-16,
+      "fit_seed": 0.0,
+      "n_censored": 0.0,
+      "n_recovery_common": 0.0,
+      "n_identified": 0.0,
+      "recovery_coverage": 0.0,
+      "r_actual": 0.0,
+      "zero_inventory_rate": 0.0
+    },
+    "excluded": "Elapsed times and newly available baseline Q diagnostics are not numerical regression targets."
+  },
+  "quotes_and_cp_coefficients": {
+    "status": "passed",
+    "cells": 25,
+    "quotes_compared": 200000,
+    "cp_fits_compared": 100,
+    "maximum_quote_difference": 0.0,
+    "maximum_cp_coefficient_difference": 0.0,
+    "source": "final E4.1 saved checkpoints"
+  },
+  "resume": {
+    "status": "passed",
+    "unchanged_checkpoints": 25,
+    "newly_trained_cells": 0,
+    "checkpoint_hashes_and_mtimes_unchanged": true,
+    "metric_bytes_unchanged": true
+  },
+  "prediction_export": {
+    "status": "passed",
+    "rows_per_method": 50000,
+    "method_count": 4,
+    "scenario_count": 5,
+    "rounds": 5,
+    "original_e0_validator_passed": true
+  },
+  "figures_visually_reviewed": 4,
+  "shared_constructor_and_fit_function_unmodified": true,
+  "tested_module_code_hashes_match_package": true
+}

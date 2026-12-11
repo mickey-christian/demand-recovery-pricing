@@ -1,0 +1,51 @@
+E4.1: five Poisson scenarios, rounds 1..5, data_source=csv
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+S01 round=001 complete, 65.30s, CP converged
+S01 round=005 complete, 65.53s, CP converged
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+S01 round=004 complete, 67.15s, CP converged
+S01 round=003 complete, 69.54s, CP converged
+S01 round=002 complete, 70.40s, CP converged
+S03 round=001 complete, 71.51s, CP converged
+S03 round=002 complete, 70.99s, CP converged
+S03 round=004 complete, 74.51s, CP converged
+S03 round=005 complete, 76.69s, CP converged
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+S03 round=003 complete, 74.26s, CP converged
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+S05 round=001 complete, 60.84s, CP converged
+S05 round=002 complete, 61.46s, CP converged
+S05 round=004 complete, 62.78s, CP converged
+S05 round=003 complete, 62.06s, CP converged
+S05 round=005 complete, 65.85s, CP converged
+S07 round=001 complete, 66.01s, CP converged
+S07 round=004 complete, 65.44s, CP converged
+S07 round=002 complete, 67.82s, CP converged
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+S07 round=005 complete, 68.67s, CP converged
+S07 round=003 complete, 70.87s, CP converged
+/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_optimize.py:404: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  warnings.warn("Values in x were outside bounds during a "
+S09 round=001 complete, 61.29s, CP converged
+ROUND 001: all five present (5 newly trained)
+S09 round=002 complete, 63.03s, CP converged
+ROUND 002: all five present (5 newly trained)
+S09 round=004 complete, 64.23s, CP converged
+ROUND 004: all five present (5 newly trained)
+S09 round=005 complete, 59.72s, CP converged
+ROUND 005: all five present (5 newly trained)
+S09 round=003 complete, 61.10s, CP converged
+ROUND 003: all five present (5 newly trained)
+E4.1 figures written to <historical-run>/pilot/figures
+COMPLETE: 25 cells, 300 metric rows. <historical-run>/pilot

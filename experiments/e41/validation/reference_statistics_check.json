@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "details": {
+    "metrics_summary": {
+      "rows": 615,
+      "maximum_absolute_differences": {
+        "value": 0.0,
+        "standard_error": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n_repeats": 0.0
+      }
+    },
+    "paired_differences": {
+      "rows": 270,
+      "maximum_absolute_differences": {
+        "estimate": 0.0,
+        "standard_error": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "paired_t": 0.0,
+        "paired_t_p": 0.0,
+        "n_pairs": 0.0
+      }
+    }
+  }
+}
